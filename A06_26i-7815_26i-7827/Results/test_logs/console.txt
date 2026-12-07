@@ -1,0 +1,30 @@
+﻿A06 correctness checks  2026-12-06 23:44:55
+Python 3.13.5 on Windows-11-10.0.26300-SP0
+
+test_equal_split (tests.test_hand_cases.BriefExample.test_equal_split) ... ok
+test_skewed_split (tests.test_hand_cases.BriefExample.test_skewed_split) ... ok
+test_trace (tests.test_hand_cases.WWSOrderLast.test_trace) ... ok
+test_budget_zero_forces_dmin (tests.test_model.EdgeCases.test_budget_zero_forces_dmin) ... ok
+test_deltas_outside_set_rejected (tests.test_model.EdgeCases.test_deltas_outside_set_rejected) ... ok
+test_illegal_allocation_rejected (tests.test_model.EdgeCases.test_illegal_allocation_rejected) ... ok
+test_insufficient_capacity_does_not_converge (tests.test_model.EdgeCases.test_insufficient_capacity_does_not_converge) ... ok
+test_invalid_specs_rejected (tests.test_model.EdgeCases.test_invalid_specs_rejected) ... ok
+test_policy_cannot_see_future (tests.test_model.EdgeCases.test_policy_cannot_see_future) ... ok
+test_zero_bandwidth_nothing_sent (tests.test_model.EdgeCases.test_zero_bandwidth_nothing_sent) ... ok
+test_zero_horizon (tests.test_model.EdgeCases.test_zero_horizon) ... ok
+test_zero_memory_vm (tests.test_model.EdgeCases.test_zero_memory_vm) ... ok
+test_zero_wws_never_dirty (tests.test_model.EdgeCases.test_zero_wws_never_dirty) ... ok
+test_closed_loop_random (tests.test_model.Invariants.test_closed_loop_random) ... ok
+test_random_instances (tests.test_model.PageLevelAgreement.test_random_instances) ... ok
+test_matches_brute_force (tests.test_policies.ConstantSplitBruteForce.test_matches_brute_force) ... ok
+test_all_implemented_policies_legal (tests.test_policies.Legality.test_all_implemented_policies_legal) ... ok
+test_properties (tests.test_policies.WaterFill.test_properties) ... ok
+test_single_vm (tests.test_solvers.HandChecked.test_single_vm) ... ok
+test_online_le_openloop_le_static (tests.test_solvers.Ordering.test_online_le_openloop_le_static) ... ok
+test_policies_never_beat_minimax_worst_case (tests.test_solvers.Ordering.test_policies_never_beat_minimax_worst_case) ... ok
+test_box_adaptation_has_no_worst_case_value (tests.test_solvers.PropositionP1.test_box_adaptation_has_no_worst_case_value) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 4.371s
+
+OK

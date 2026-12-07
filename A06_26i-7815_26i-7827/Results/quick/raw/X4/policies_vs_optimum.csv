@@ -1,0 +1,41 @@
+set,seed,id,instance,thetas,online_opt,open_loop,comma_like,equal,ours,proportional,static_robust,vmbuddies_like
+design_informed,2024,0,"B3 T5 G3 first M3W1d[1,3];M4W4d[0,2]","[1, 1]",3,3,4,4,3,4,6,3
+design_informed,2024,1,"B3 T5 G2 last M2W2d[0,1];M3W1d[1,3];M5W1d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,2,"B2 T5 G1 last M5W5d[1,2];M5W2d[0,1]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,3,"B3 T5 G3 last M2W1d[1,2];M5W2d[1,2];M4W2d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,4,"B2 T5 G1 last M3W1d[1,2];M2W1d[0,1];M5W3d[0,1]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,5,"B3 T5 G3 first M5W2d[1,2];M4W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,6,"B2 T5 G1 first M5W5d[0,1];M4W1d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,7,"B2 T5 G3 first M2W1d[0,2];M3W1d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,8,"B3 T5 G1 last M4W1d[0,2];M2W1d[0,1];M3W3d[0,1]","[1, 1, 1]",3,,3,3,3,3,6,3
+design_informed,2024,9,"B3 T5 G2 first M5W4d[0,2];M5W2d[0,1];M4W2d[1,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,10,"B2 T5 G3 last M5W2d[0,2];M5W4d[0,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,11,"B3 T5 G2 first M2W1d[1,2];M3W2d[0,2]","[1, 1]",2,2,3,3,2,3,2,2
+design_informed,2024,12,"B2 T5 G3 first M5W2d[1,2];M2W2d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,13,"B3 T5 G1 last M4W1d[0,2];M3W3d[0,1]","[1, 0]",3,3,3,4,3,4,3,4
+design_informed,2024,14,"B2 T5 G3 last M2W1d[0,2];M5W5d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,15,"B2 T5 G2 last M2W2d[1,3];M4W2d[0,2]","[1, 1]",5,6,5,6,5,5,6,6
+design_informed,2024,16,"B2 T5 G1 first M3W3d[1,2];M4W2d[1,3];M5W3d[0,2]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,17,"B2 T5 G1 last M5W2d[1,3];M4W4d[0,1]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,18,"B3 T5 G1 last M4W3d[0,1];M5W2d[0,2]","[0, 0]",4,4,4,4,4,4,6,4
+design_informed,2024,19,"B2 T5 G2 last M4W4d[0,1];M3W1d[0,2];M3W3d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,0,"B2 T5 G3 first M4W1d[1,3];M3W2d[1,2];M5W4d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,1,"B2 T5 G3 last M5W5d[0,2];M4W4d[1,2];M4W3d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,2,"B2 T5 G3 first M3W2d[0,2];M2W2d[0,1]","[1, 0]",4,5,5,5,4,5,6,5
+held_out,31415,3,"B2 T5 G3 last M4W3d[0,2];M2W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,4,"B2 T5 G2 last M2W1d[0,2];M3W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,5,"B2 T5 G1 last M4W2d[0,2];M5W2d[1,2];M4W3d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,6,"B3 T5 G1 last M2W2d[0,1];M4W3d[0,2]","[1, 0]",3,3,3,3,3,3,6,3
+held_out,31415,7,"B3 T5 G1 first M2W1d[1,3];M2W2d[0,2];M2W1d[0,2]","[1, 1, 0]",2,,3,3,2,3,3,3
+held_out,31415,8,"B2 T5 G1 last M4W3d[1,2];M5W3d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,9,"B3 T5 G1 first M5W1d[0,2];M5W2d[0,2];M3W2d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,10,"B3 T5 G2 last M4W2d[0,2];M2W2d[0,1]","[1, 0]",3,3,4,4,3,4,4,4
+held_out,31415,11,"B2 T5 G1 first M5W4d[0,1];M4W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,12,"B3 T5 G2 first M5W5d[0,2];M3W1d[0,1];M5W3d[0,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,13,"B2 T5 G3 last M2W2d[0,1];M5W2d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,14,"B2 T5 G3 last M3W1d[0,2];M3W1d[1,3];M5W3d[1,3]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,15,"B3 T5 G1 first M3W3d[1,3];M4W1d[1,3]","[1, 1]",3,3,4,4,4,4,6,4
+held_out,31415,16,"B3 T5 G2 last M3W3d[1,3];M5W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,17,"B3 T5 G1 last M4W2d[0,2];M4W2d[1,2]","[0, 1]",4,4,4,4,4,4,6,4
+held_out,31415,18,"B3 T5 G2 first M4W4d[0,1];M5W1d[1,3];M4W4d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,19,"B3 T5 G1 first M2W2d[0,2];M5W3d[1,2];M3W2d[0,2]","[0, 0, 0]",6,,6,6,6,6,6,6

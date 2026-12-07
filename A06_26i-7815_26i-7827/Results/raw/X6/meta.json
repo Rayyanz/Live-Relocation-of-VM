@@ -1,0 +1,29 @@
+{
+  "experiment": "X6",
+  "config": {
+    "budget_fraction": 0.1,
+    "starts": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90
+    ],
+    "burst_vms": [
+      0,
+      2
+    ],
+    "thetas": [
+      2457,
+      2457,
+      2457
+    ],
+    "config": "configs/x5_calibrated.json"
+  },
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "started": "2026-12-07 04:27:38",
+  "finished": "2026-12-07 04:27:59"
+}

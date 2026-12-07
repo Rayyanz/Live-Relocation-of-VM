@@ -1,0 +1,15 @@
+# Report PDFs and the defence presentation (kept out of the repository)
+*.pdf
+*.pptx
+
+# Build output and course-provided archives
+*.zip
+
+# Course materials that are not our work
+Project Allocation.xlsx
+Research Template.docx
+
+# Python and Office temporary files
+__pycache__/
+*.pyc
+~$*

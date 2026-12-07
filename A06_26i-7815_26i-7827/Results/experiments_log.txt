@@ -1,0 +1,182 @@
+﻿X1: 29923 steps compared, 0 mismatches
+  [X1 took 0.9 s]
+
+X2: P1 held on 200/200 box instances; best constant split worse than online on 16
+  [X2 took 3.2 s]
+
+X3: adapting strictly helped in 0/280 (instance, Gamma) cases
+  figure: ..\Results\figures\x3_value_of_adaptation.png
+  [X3 took 10.3 s]
+
+X3S: fraction of instances where observation strictly helps
+  makespan G=0: 0/100  G=1: 14/100  G=2: 11/100  G=3: 2/100  G=4: 1/100  G=box: 0/100
+  sum      G=0: 0/100  G=1: 0/100  G=2: 0/100  G=3: 0/100  G=4: 0/100  G=box: 0/100
+  of 28 helped cases, 19 are 'open-loop misses the cap, online meets it'
+  figure: ..\Results\figures\x3s_value_of_observation.png
+  [X3S took 132.2 s]
+
+X4 [design_informed, seed 2024]: exact worst-case makespan vs online optimum (400 instances)
+  the online optimum finishes within the horizon in 148/400; in the others it is horizon+1, which a policy that also fails matches trivially
+  policy             optimal  optimal where opt finishes  mean gap  max gap  beats open-loop (2-VM)
+  open_loop          234/268                    91/125      0.127        1                       0
+  comma_like         337/400                    85/148      0.160        2                      13
+  equal              335/400                    83/148      0.170        2                       6
+  ours               384/400                   132/148      0.040        1                      29
+  proportional       324/400                    72/148      0.193        2                       6
+  static_robust      275/400                    23/148      0.525        4                       0
+  vmbuddies_like     346/400                    94/148      0.138        2                      11
+X4 [held_out, seed 31415]: exact worst-case makespan vs online optimum (400 instances)
+  the online optimum finishes within the horizon in 127/400; in the others it is horizon+1, which a policy that also fails matches trivially
+  policy             optimal  optimal where opt finishes  mean gap  max gap  beats open-loop (2-VM)
+  open_loop          233/260                    74/101      0.108        2                       0
+  comma_like         336/400                    63/127      0.182        2                       6
+  equal              334/400                    61/127      0.185        2                       5
+  ours               387/400                   114/127      0.035        2                      25
+  proportional       330/400                    57/127      0.193        2                       4
+  static_robust      292/400                    19/127      0.450        4                       0
+  vmbuddies_like     338/400                    65/127      0.165        2                       8
+  figure: ..\Results\figures\x4_policies_vs_optimum.png
+  [X4 took 309.2 s]
+
+X5: skipped (stop-time only or not implemented): ours
+X5: max residual (pages) at stop-and-copy
+  uncert. policy           greedy_max end_burst late_burst   random mean +/-95%CI
+  box     comma_like            15738     15738       3840       2282.3 +/-  306.2
+  box     equal                  3840      3840       3840       2282.3 +/-  306.2
+  box     proportional          67719     67719       3840       2282.3 +/-  306.2
+  box     static_robust         31870     31870      31822      31870.0 +/-    0.0
+  box     vmbuddies_like        14960     14960       3840       2282.3 +/-  306.2
+  budget  comma_like              960      3840        960        960.0 +/-    0.0
+  budget  equal                   960      3840        960        960.0 +/-    0.0
+  budget  proportional            960      3840        960        960.0 +/-    0.0
+  budget  static_robust         31870     31870      31822      31870.0 +/-    0.0
+  budget  vmbuddies_like          960      3840        960        960.0 +/-    0.0
+  [X5 took 110.2 s]
+
+X5S: makespan (s; 151 = some VM unfinished at the horizon)
+   Gamma policy          worst by            random mean +/-95%CI worst resent
+     0.0 comma_like        112 front_load         112.0 +/-   0.0       131072
+     0.0 equal             112 front_load         112.0 +/-   0.0       128472
+     0.0 ours              101 front_load         101.0 +/-   0.0        40960
+     0.0 proportional      105 front_load         105.0 +/-   0.0        70830
+     0.0 static_robust     151 front_load         151.0 +/-   0.0        62806
+     0.0 vmbuddies_like    112 front_load         112.0 +/-   0.0       131072
+    0.02 comma_like        119 blocker            114.0 +/-   0.0       148278
+    0.02 equal             119 blocker            114.0 +/-   0.0       145678
+    0.02 ours              103 blocker            102.9 +/-   0.1        57344
+    0.02 proportional      107 blocker            106.1 +/-   0.1        88548
+    0.02 static_robust     151 blocker            151.0 +/-   0.0        96756
+    0.02 vmbuddies_like    119 blocker            114.0 +/-   0.0       150736
+    0.05 comma_like        130 blocker            116.0 +/-   0.0       175316
+    0.05 equal             130 blocker            115.9 +/-   0.1       172716
+    0.05 ours              107 blocker            104.1 +/-   0.1        85972
+    0.05 proportional      110 blocker            108.9 +/-   0.1       114688
+    0.05 static_robust     151 blocker            151.0 +/-   0.0       150106
+    0.05 vmbuddies_like    130 blocker            116.0 +/-   0.0       177774
+     0.1 comma_like        149 blocker            119.5 +/-   0.2       222018
+     0.1 equal             148 blocker            118.4 +/-   0.2       216960
+     0.1 ours              113 blocker            107.2 +/-   0.1       133530
+     0.1 proportional      116 blocker            112.0 +/-   0.0       163840
+     0.1 static_robust     151 blocker            151.0 +/-   0.0       237406
+     0.1 vmbuddies_like    148 blocker            120.0 +/-   0.1       222018
+     0.2 comma_like        151 blocker            124.9 +/-   0.2       262144
+     0.2 equal             151 blocker            119.8 +/-   0.1       221876
+     0.2 ours              124 blocker            111.8 +/-   0.3       223642
+     0.2 proportional      127 blocker            118.9 +/-   0.2       253952
+     0.2 static_robust     151 blocker            151.0 +/-   0.0       416856
+     0.2 vmbuddies_like    151 blocker            123.0 +/-   0.1       260461
+     box comma_like        151 front_load         137.2 +/-   0.7       442368
+     box equal             151 front_load         125.8 +/-   0.5       370688
+     box ours              151 front_load         111.9 +/-   0.4       590336
+     box proportional      151 front_load         120.1 +/-   0.4       484361
+     box static_robust     151 front_load         151.0 +/-   0.0       465356
+     box vmbuddies_like    151 front_load         138.0 +/-   0.7       442368
+X5S paired difference in makespan, ours - baseline, random adversary (mean +/- 95% CI, s)
+   Gamma          comma_like               equal        proportional       static_robust      vmbuddies_like
+     0.0      -11.0 +/-  0.0      -11.0 +/-  0.0       -4.0 +/-  0.0      -50.0 +/-  0.0      -11.0 +/-  0.0
+    0.02      -11.1 +/-  0.1      -11.1 +/-  0.1       -3.2 +/-  0.1      -48.1 +/-  0.1      -11.1 +/-  0.1
+    0.05      -11.9 +/-  0.1      -11.8 +/-  0.1       -4.8 +/-  0.1      -46.9 +/-  0.1      -11.9 +/-  0.1
+     0.1      -12.3 +/-  0.2      -11.2 +/-  0.3       -4.8 +/-  0.1      -43.8 +/-  0.1      -12.8 +/-  0.2
+     0.2      -13.1 +/-  0.5       -8.0 +/-  0.4       -7.0 +/-  0.3      -39.2 +/-  0.3      -11.2 +/-  0.4
+     box      -25.3 +/-  0.8      -13.9 +/-  0.5       -8.2 +/-  0.3      -39.1 +/-  0.4      -26.1 +/-  0.7
+  figure: ..\Results\figures\x5s_calibrated_worst_makespan.png
+  figure: ..\Results\figures\x5s_random_boxplots.png
+  [X5S took 305.5 s]
+
+X6: makespan (s) when one VM is quiet and then bursts (Gamma 10%); nominal = no bursts
+  burst on web:   comma_like        equal         ours proportional static_robus vmbuddies_li
+           nominal          112          112          101          105          151          112
+           start 0          113          113          103          106          151          113
+          start 15          113          113          103          106          151          113
+          start 30          113          113          103          106          151          113
+          start 45          113          113          102          105          151          113
+          start 60          113          113          102          105          151          113
+          start 75          113          113          101          105          151          113
+          start 90          113          112          101          105          151          113
+  burst on db:   comma_like        equal         ours proportional static_robus vmbuddies_li
+           nominal          112          112          101          105          151          112
+           start 0          120          117          109          112          151          120
+          start 15          120          117          109          112          151          120
+          start 30          120          117          110          112          151          120
+          start 45          120          117          101          114          151          120
+          start 60          120          117          101          105          151          120
+          start 75          120          117          101          105          151          120
+          start 90          120          119          101          105          151          120
+  figure: ..\Results\figures\x6_wrong_estimates.png
+  [X6 took 22.0 s]
+
+X7: worst makespan over heuristic adversaries, as a multiple of the first-copy time (unfinished VMs in brackets)
+  part vms:                  comma_like         equal          ours  proportional  static_robus  vmbuddies_li
+               n=3 rho=0.594         1.41         1.41         1.12         1.17         1.80         1.40
+               n=6 rho=0.594         1.66         1.65         1.10         1.17         1.80         1.41
+              n=12 rho=0.594     2.01 (1)     2.01 (1)         1.11         1.17         1.80         1.41
+              n=24 rho=0.594     2.01 (1)     2.01 (1)         1.11         1.17         1.80         1.81
+  part load:                  comma_like         equal          ours  proportional  static_robus  vmbuddies_li
+  bandwidth_pages=1280 rho=3.8     2.00 (3)     2.00 (1)     2.00 (3)     2.00 (3)     2.00 (1)     2.00 (3)
+  bandwidth_pages=5120 rho=0.95         1.53         1.50         1.21         1.27     2.01 (2)         1.51
+  bandwidth_pages=8192 rho=0.594         1.41         1.41         1.12         1.17         1.80         1.40
+  bandwidth_pages=16384 rho=0.297         1.46         1.46         1.08         1.10         1.31         1.44
+  bandwidth_pages=32768 rho=0.148         1.79         1.79         1.12         1.25         1.67         1.79
+  figure: ..\Results\figures\x7_failure_regimes.png
+  [X7 took 821.7 s]
+
+X8: mean time per decision (ms), calibrated tiers replicated to n VMs
+       n    comma_like         equal          ours  proportional  static_robus  vmbuddies_li
+       3         0.015         0.007         0.213         0.008         0.000         9.180
+      10         0.029         0.014         0.427         0.017         0.000        35.478
+      30         0.063         0.031         1.566         0.035         0.000       113.334
+     100         0.192         0.092         6.199         0.135             -             -
+     300         0.527         0.261        19.853         0.291             -             -
+    1000         1.738         0.899        67.289         1.154             -             -
+  exact online_stop (whole game, tiny instances):
+    n=2 T=3: 11.93 ms
+    n=3 T=3: 43.55 ms
+    n=2 T=4: 28.55 ms
+    n=3 T=4: 148.79 ms
+    n=2 T=5: 47.12 ms
+    n=3 T=5: 546.03 ms
+    n=2 T=6: 82.29 ms
+    n=3 T=6: 869.75 ms
+  figure: ..\Results\figures\x8_overhead.png
+  [X8 took 41.3 s]
+
+X9: worst makespan (s) over heuristic adversaries; * = best policy in the row
+  Gamma      parameter  value   comma_like        equal         ours proportional static_robus vmbuddies_li
+   0.05          theta   1229         151          151          138*         150          151          151 
+   0.05          theta   2457         130          130          107*         110          151          130 
+   0.05          theta   4915         115          115          103*         108          151          115 
+   0.05      wws_order  first         130          130          107*         110          151          130 
+   0.05      wws_order   last         120          120          104*         104*         151          120 
+   0.05  dmin_fraction    0.1         117          117          103*         104          151          117 
+   0.05  dmin_fraction   0.25         130          130          107*         110          151          130 
+   0.05  dmin_fraction    0.5         151          151          118*         125          151          151 
+    0.1          theta   1229         151*         151*         151*         151*         151*         151*
+    0.1          theta   2457         149          148          113*         116          151          148 
+    0.1          theta   4915         119          117          106*         112          151          119 
+    0.1      wws_order  first         149          148          113*         116          151          148 
+    0.1      wws_order   last         139          139          109*         109*         151          138 
+    0.1  dmin_fraction    0.1         133          133          107*         109          151          132 
+    0.1  dmin_fraction   0.25         149          148          113*         116          151          148 
+    0.1  dmin_fraction    0.5         151          151          128*         135          151          151 
+  [X9 took 111.4 s]
+

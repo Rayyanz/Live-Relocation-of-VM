@@ -1,0 +1,53 @@
+A06 correctness checks  2026-12-07 04:12:54
+Python 3.13.5 on Windows-11-10.0.26300-SP0
+
+test_equal_split (tests.test_hand_cases.BriefExample.test_equal_split) ... ok
+test_skewed_split (tests.test_hand_cases.BriefExample.test_skewed_split) ... ok
+test_trace (tests.test_hand_cases.WWSOrderLast.test_trace) ... ok
+test_budget_zero_forces_dmin (tests.test_model.EdgeCases.test_budget_zero_forces_dmin) ... ok
+test_deltas_outside_set_rejected (tests.test_model.EdgeCases.test_deltas_outside_set_rejected) ... ok
+test_illegal_allocation_rejected (tests.test_model.EdgeCases.test_illegal_allocation_rejected) ... ok
+test_insufficient_capacity_does_not_converge (tests.test_model.EdgeCases.test_insufficient_capacity_does_not_converge) ... ok
+test_invalid_specs_rejected (tests.test_model.EdgeCases.test_invalid_specs_rejected) ... ok
+test_policy_cannot_see_future (tests.test_model.EdgeCases.test_policy_cannot_see_future) ... ok
+test_zero_bandwidth_nothing_sent (tests.test_model.EdgeCases.test_zero_bandwidth_nothing_sent) ... ok
+test_zero_horizon (tests.test_model.EdgeCases.test_zero_horizon) ... ok
+test_zero_memory_vm (tests.test_model.EdgeCases.test_zero_memory_vm) ... ok
+test_zero_wws_never_dirty (tests.test_model.EdgeCases.test_zero_wws_never_dirty) ... ok
+test_closed_loop_random (tests.test_model.Invariants.test_closed_loop_random) ... ok
+test_random_instances (tests.test_model.PageLevelAgreement.test_random_instances) ... ok
+test_brief_style_case (tests.test_ours.ExactWorstCase.test_brief_style_case) ... ok
+test_never_beats_optimum_and_replay_agrees (tests.test_ours.ExactWorstCase.test_never_beats_optimum_and_replay_agrees) ... ok
+test_x4_instance_387 (tests.test_ours.ExactWorstCase.test_x4_instance_387)
+Regression: without the useful-pages pass the worst case is 6 (optimum 4); ... ok
+test_finish_need_single_vm (tests.test_ours.Helpers.test_finish_need_single_vm) ... ok
+test_robust_time_matches_hand (tests.test_ours.Helpers.test_robust_time_matches_hand) ... ok
+test_legal_and_no_waste_under_random_adversaries (tests.test_ours.Legality.test_legal_and_no_waste_under_random_adversaries) ... ok
+test_requires_stop_time_mode (tests.test_ours.Legality.test_requires_stop_time_mode) ... ok
+test_matches_brute_force (tests.test_policies.ConstantSplitBruteForce.test_matches_brute_force) ... ok
+test_all_implemented_policies_legal (tests.test_policies.Legality.test_all_implemented_policies_legal) ... ok
+test_properties (tests.test_policies.WaterFill.test_properties) ... ok
+test_single_vm (tests.test_solvers.HandChecked.test_single_vm) ... ok
+test_online_le_openloop_le_static (tests.test_solvers.Ordering.test_online_le_openloop_le_static) ... ok
+test_policies_never_beat_minimax_worst_case (tests.test_solvers.Ordering.test_policies_never_beat_minimax_worst_case) ... ok
+test_box_adaptation_has_no_worst_case_value (tests.test_solvers.PropositionP1.test_box_adaptation_has_no_worst_case_value) ... ok
+test_blocker_delays_single_vm_once_per_budget (tests.test_stop_adversaries.Behaviour.test_blocker_delays_single_vm_once_per_budget) ... ok
+test_heuristics_never_exceed_exact_worst_case (tests.test_stop_adversaries.Behaviour.test_heuristics_never_exceed_exact_worst_case) ... ok
+test_last_blocker_waits_for_last (tests.test_stop_adversaries.Behaviour.test_last_blocker_waits_for_last) ... ok
+test_hand (tests.test_stop_adversaries.BlockCost.test_hand) ... ok
+test_matches_brute_force (tests.test_stop_adversaries.BlockCost.test_matches_brute_force) ... ok
+test_replicate_tiers (tests.test_stop_adversaries.ExperimentHelpers.test_replicate_tiers) ... ok
+test_worst_over_is_max_of_single_runs (tests.test_stop_adversaries.ExperimentHelpers.test_worst_over_is_max_of_single_runs) ... ok
+test_box_no_value_of_observation (tests.test_stopping.BoxCase.test_box_no_value_of_observation) ... ok
+test_brief_style_case_by_hand (tests.test_stopping.CrossCheck.test_brief_style_case_by_hand)
+Worked by hand: A=(M5,W1,d[0,2],theta 1), B=(M3,W1,d[0,1],theta 0), B=2, T=4, Gamma=1. ... ok
+test_online_stop_matches_naive (tests.test_stopping.CrossCheck.test_online_stop_matches_naive) ... ok
+test_single_vm (tests.test_stopping.HandChecked.test_single_vm) ... ok
+test_unfinished_charged_T_plus_1 (tests.test_stopping.HandChecked.test_unfinished_charged_T_plus_1) ... ok
+test_full_bandwidth_restriction_is_safe (tests.test_stopping.SolverSanity.test_full_bandwidth_restriction_is_safe) ... ok
+test_ordering (tests.test_stopping.SolverSanity.test_ordering) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 11.704s
+
+OK

@@ -1,0 +1,106 @@
+{
+  "experiment": "X5S",
+  "config": {
+    "_comment": "Calibrated 3-tier scenario. Units: 4 KiB pages, 1 s steps. Values marked ASSUMPTION are ours; justify or vary them in the report.",
+    "page_kib": 4,
+    "step_seconds": 1,
+    "bandwidth_pages": 8192,
+    "_bandwidth_source": "256 Mbit/s shared migration bandwidth (COMMA, VEE'14, Sec. 4.6), taken as ~32 MiB/s = 8192 pages/s (decimal vs binary units approximated)",
+    "horizon": 150,
+    "_horizon_source": "ASSUMPTION: first pass of 3 GiB at ~32 MiB/s takes ~96 s; 150 s leaves time for re-transfer rounds",
+    "wws_order": "first",
+    "vms": [
+      {
+        "name": "web",
+        "memory": 262144,
+        "wws": 16128,
+        "d_min": 128,
+        "d_max": 512
+      },
+      {
+        "name": "app",
+        "memory": 262144,
+        "wws": 24576,
+        "d_min": 128,
+        "d_max": 512
+      },
+      {
+        "name": "db",
+        "memory": 262144,
+        "wws": 128512,
+        "d_min": 960,
+        "d_max": 3840
+      }
+    ],
+    "_vm_sources": {
+      "memory": "1 GB per VM (COMMA Table 4) = 262144 pages",
+      "wws": "VMbuddies Table 2, S&L pattern: Web 63 MB, App 96 MB, DB 502 MB",
+      "d_max": "COMMA Table 4 max dirty rate: web/app 2 MB/s = 512 pages/s, DB 15 MB/s = 3840 pages/s",
+      "d_min": "ASSUMPTION: 25% of d_max"
+    },
+    "budget_fraction": 0.2,
+    "_budget_source": "ASSUMPTION: Gamma = 20% of the maximum total excess (sum_i (d_max - d_min) * horizon)",
+    "seeds": 30,
+    "quick_seeds": 5,
+    "late_burst": {
+      "vm_index": 2,
+      "start": 60
+    },
+    "stop": {
+      "theta_pages": 2457,
+      "_theta_source": "ASSUMPTION: 300 ms downtime target; at 8192 pages/s the final stop-and-copy may hold 0.3 * 8192 = 2457 pages",
+      "budget_fractions": [
+        0.0,
+        0.02,
+        0.05,
+        0.1,
+        0.2,
+        null
+      ],
+      "_budget_note": "Gamma = fraction * sum_i (d_max - d_min) * horizon; null = box (no budget). Under box, db's d_max (3840) > theta, so db can never be guaranteed to stop",
+      "seeds": 30,
+      "quick_seeds": 5
+    },
+    "seeds_used": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "thetas": [
+      2457,
+      2457,
+      2457
+    ]
+  },
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "started": "2026-12-07 04:22:32",
+  "finished": "2026-12-07 04:27:37"
+}

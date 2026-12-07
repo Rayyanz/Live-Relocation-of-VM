@@ -1,0 +1,801 @@
+set,seed,id,instance,thetas,online_opt,open_loop,comma_like,equal,ours,proportional,static_robust,vmbuddies_like
+design_informed,2024,0,"B3 T5 G3 first M3W1d[1,3];M4W4d[0,2]","[1, 1]",3,3,4,4,3,4,6,3
+design_informed,2024,1,"B3 T5 G2 last M2W2d[0,1];M3W1d[1,3];M5W1d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,2,"B2 T5 G1 last M5W5d[1,2];M5W2d[0,1]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,3,"B3 T5 G3 last M2W1d[1,2];M5W2d[1,2];M4W2d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,4,"B2 T5 G1 last M3W1d[1,2];M2W1d[0,1];M5W3d[0,1]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,5,"B3 T5 G3 first M5W2d[1,2];M4W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,6,"B2 T5 G1 first M5W5d[0,1];M4W1d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,7,"B2 T5 G3 first M2W1d[0,2];M3W1d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,8,"B3 T5 G1 last M4W1d[0,2];M2W1d[0,1];M3W3d[0,1]","[1, 1, 1]",3,,3,3,3,3,6,3
+design_informed,2024,9,"B3 T5 G2 first M5W4d[0,2];M5W2d[0,1];M4W2d[1,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,10,"B2 T5 G3 last M5W2d[0,2];M5W4d[0,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,11,"B3 T5 G2 first M2W1d[1,2];M3W2d[0,2]","[1, 1]",2,2,3,3,2,3,2,2
+design_informed,2024,12,"B2 T5 G3 first M5W2d[1,2];M2W2d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,13,"B3 T5 G1 last M4W1d[0,2];M3W3d[0,1]","[1, 0]",3,3,3,4,3,4,3,4
+design_informed,2024,14,"B2 T5 G3 last M2W1d[0,2];M5W5d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,15,"B2 T5 G2 last M2W2d[1,3];M4W2d[0,2]","[1, 1]",5,6,5,6,5,5,6,6
+design_informed,2024,16,"B2 T5 G1 first M3W3d[1,2];M4W2d[1,3];M5W3d[0,2]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,17,"B2 T5 G1 last M5W2d[1,3];M4W4d[0,1]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,18,"B3 T5 G1 last M4W3d[0,1];M5W2d[0,2]","[0, 0]",4,4,4,4,4,4,6,4
+design_informed,2024,19,"B2 T5 G2 last M4W4d[0,1];M3W1d[0,2];M3W3d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,20,"B3 T5 G3 first M4W2d[1,3];M3W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,21,"B3 T5 G2 last M3W1d[1,2];M5W1d[1,3];M3W3d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,22,"B3 T5 G2 last M4W4d[0,2];M4W3d[1,2];M2W1d[1,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,23,"B3 T5 G3 last M2W1d[1,2];M5W2d[1,2]","[1, 1]",5,5,5,6,5,6,6,5
+design_informed,2024,24,"B3 T5 G1 first M2W2d[0,1];M4W3d[1,3];M2W2d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,25,"B3 T5 G2 first M3W2d[0,2];M2W1d[0,2]","[1, 0]",3,3,4,4,4,4,4,4
+design_informed,2024,26,"B2 T5 G3 last M3W2d[0,1];M5W4d[1,2];M2W2d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,27,"B2 T5 G2 first M5W4d[1,3];M5W1d[0,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,28,"B2 T5 G1 first M4W4d[1,3];M5W5d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,29,"B2 T5 G1 last M3W1d[0,2];M2W2d[0,1]","[0, 0]",4,4,4,4,4,4,6,4
+design_informed,2024,30,"B2 T5 G3 last M4W1d[1,3];M3W2d[0,2]","[1, 0]",5,5,6,6,5,6,6,6
+design_informed,2024,31,"B2 T5 G1 first M3W2d[1,2];M5W3d[0,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,32,"B3 T5 G2 first M2W1d[1,2];M3W1d[0,1];M5W2d[0,1]","[1, 1, 1]",4,,4,4,4,4,6,4
+design_informed,2024,33,"B3 T5 G3 first M3W2d[0,1];M3W1d[1,2];M4W2d[1,3]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,34,"B2 T5 G3 first M2W2d[1,2];M4W3d[0,1];M4W1d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,35,"B3 T5 G1 last M5W4d[1,3];M4W2d[0,1]","[1, 0]",5,5,5,5,5,5,5,5
+design_informed,2024,36,"B3 T5 G3 last M3W1d[1,2];M5W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,37,"B3 T5 G2 last M3W1d[1,3];M5W5d[1,2];M3W3d[1,3]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,38,"B2 T5 G3 last M2W1d[1,2];M3W2d[0,2]","[1, 1]",3,3,3,3,3,3,5,3
+design_informed,2024,39,"B2 T5 G3 first M4W2d[1,3];M3W2d[1,2];M2W2d[0,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,40,"B2 T5 G1 last M3W1d[0,1];M2W1d[1,2];M3W1d[1,3]","[1, 1, 1]",3,,3,3,3,3,6,3
+design_informed,2024,41,"B2 T5 G2 first M2W2d[1,3];M5W4d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,42,"B3 T5 G1 first M4W4d[0,1];M4W2d[0,2];M2W1d[0,1]","[1, 1, 1]",3,,4,3,3,4,6,4
+design_informed,2024,43,"B2 T5 G1 first M2W2d[0,1];M4W2d[1,2]","[1, 1]",5,5,5,5,5,5,6,5
+design_informed,2024,44,"B3 T5 G1 first M3W1d[1,2];M5W3d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,45,"B2 T5 G2 first M4W1d[0,2];M5W1d[0,2];M3W2d[1,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,46,"B3 T5 G3 first M4W3d[0,1];M5W4d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,47,"B2 T5 G1 first M5W2d[0,1];M3W1d[1,2]","[0, 1]",5,5,5,5,5,5,6,5
+design_informed,2024,48,"B3 T5 G1 first M2W2d[1,3];M2W1d[0,1];M5W1d[0,1]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,49,"B2 T5 G2 first M2W2d[0,1];M5W4d[1,2];M5W5d[1,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,50,"B3 T5 G1 first M2W2d[1,3];M2W2d[1,2]","[1, 1]",3,4,3,3,3,3,6,3
+design_informed,2024,51,"B3 T5 G2 first M4W4d[0,1];M3W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,52,"B2 T5 G1 last M5W1d[0,1];M5W1d[0,2]","[1, 1]",4,4,4,4,4,4,4,4
+design_informed,2024,53,"B3 T5 G2 first M4W4d[0,1];M3W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,54,"B3 T5 G3 last M5W1d[1,3];M4W3d[1,3];M2W2d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,55,"B2 T5 G1 first M5W4d[1,2];M2W2d[0,2];M5W1d[0,1]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,56,"B2 T5 G3 last M2W1d[0,1];M2W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,57,"B2 T5 G3 first M5W1d[1,3];M5W3d[1,2];M5W1d[1,3]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,58,"B2 T5 G1 last M3W3d[0,1];M3W1d[0,2]","[0, 0]",4,4,4,4,4,4,4,4
+design_informed,2024,59,"B2 T5 G2 last M2W1d[1,3];M4W3d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,60,"B2 T5 G2 last M3W3d[1,3];M4W4d[1,3];M3W1d[0,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,61,"B2 T5 G2 first M2W2d[1,3];M3W2d[0,1]","[1, 1]",4,5,4,5,4,5,6,5
+design_informed,2024,62,"B2 T5 G3 last M5W3d[0,2];M5W4d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,63,"B2 T5 G2 last M3W2d[1,2];M3W3d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,64,"B2 T5 G2 last M3W2d[0,1];M3W2d[1,3]","[1, 1]",5,5,5,5,5,5,6,5
+design_informed,2024,65,"B3 T5 G1 last M3W3d[0,1];M5W5d[1,2]","[1, 1]",4,4,4,4,4,4,6,4
+design_informed,2024,66,"B2 T5 G3 first M3W2d[1,2];M3W3d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,67,"B3 T5 G3 first M4W4d[1,2];M4W2d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,68,"B3 T5 G3 first M4W1d[1,2];M3W1d[0,1];M5W5d[0,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,69,"B2 T5 G1 first M4W1d[1,2];M2W1d[0,2]","[1, 1]",3,3,3,3,3,3,4,3
+design_informed,2024,70,"B3 T5 G2 last M2W1d[1,2];M3W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,71,"B3 T5 G1 last M2W1d[1,2];M4W4d[0,1];M5W2d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,72,"B2 T5 G3 first M4W1d[1,2];M4W4d[0,1];M5W4d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,73,"B3 T5 G2 last M2W2d[0,2];M5W1d[0,1]","[1, 0]",4,4,4,5,4,5,5,5
+design_informed,2024,74,"B2 T5 G1 first M4W4d[0,1];M5W5d[0,1]","[0, 1]",5,5,5,5,5,5,6,5
+design_informed,2024,75,"B2 T5 G2 last M4W4d[0,2];M4W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,76,"B3 T5 G3 first M4W1d[1,2];M2W1d[1,3];M4W1d[0,1]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,77,"B2 T5 G1 last M3W2d[1,2];M4W3d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,78,"B2 T5 G3 last M4W1d[1,3];M4W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,79,"B3 T5 G1 last M3W1d[0,1];M3W1d[1,2]","[1, 1]",2,2,2,2,2,2,2,2
+design_informed,2024,80,"B3 T5 G3 last M2W2d[0,1];M5W1d[1,3];M4W4d[0,1]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,81,"B3 T5 G1 first M3W3d[0,1];M2W1d[1,2]","[1, 1]",2,2,2,2,2,2,2,2
+design_informed,2024,82,"B3 T5 G2 last M2W1d[1,2];M3W1d[0,1];M2W2d[0,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,83,"B2 T5 G3 first M3W3d[1,2];M5W5d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,84,"B3 T5 G1 last M2W1d[0,1];M3W2d[0,2]","[1, 0]",2,2,2,3,2,3,3,3
+design_informed,2024,85,"B2 T5 G2 first M2W1d[0,2];M3W3d[0,2];M5W2d[0,1]","[0, 1, 1]",5,,5,5,6,6,6,5
+design_informed,2024,86,"B3 T5 G1 first M3W1d[1,2];M4W4d[0,1];M5W1d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,87,"B2 T5 G1 first M4W1d[1,3];M5W2d[0,1];M5W5d[1,2]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,88,"B2 T5 G2 first M3W3d[0,2];M2W1d[1,2]","[1, 1]",3,3,3,3,3,4,4,3
+design_informed,2024,89,"B2 T5 G1 last M4W1d[1,3];M3W3d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,90,"B3 T5 G3 last M5W2d[1,2];M4W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,91,"B3 T5 G3 first M4W3d[1,2];M5W4d[0,1];M3W3d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,92,"B2 T5 G2 first M3W3d[0,1];M3W2d[1,3];M3W3d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,93,"B3 T5 G3 first M2W1d[0,2];M5W2d[0,1]","[1, 1]",3,3,3,3,3,3,4,3
+design_informed,2024,94,"B2 T5 G3 first M2W1d[1,2];M5W4d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,95,"B3 T5 G1 last M5W4d[1,2];M5W1d[0,1]","[1, 1]",4,4,5,5,4,5,5,5
+design_informed,2024,96,"B2 T5 G3 first M4W3d[0,2];M5W4d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,97,"B2 T5 G3 last M3W2d[0,1];M4W3d[0,2]","[1, 1]",4,5,4,4,5,5,6,4
+design_informed,2024,98,"B2 T5 G1 last M2W1d[0,1];M4W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,99,"B3 T5 G1 last M5W2d[1,2];M2W2d[1,3];M5W1d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,100,"B2 T5 G1 last M2W2d[1,2];M4W2d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,101,"B2 T5 G2 last M4W1d[1,2];M2W1d[1,3]","[1, 1]",2,2,3,2,2,2,3,2
+design_informed,2024,102,"B2 T5 G3 first M5W3d[1,2];M3W2d[0,1];M5W5d[0,1]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,103,"B2 T5 G2 first M5W5d[1,2];M5W3d[0,1];M5W5d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,104,"B2 T5 G3 last M2W1d[1,3];M5W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,105,"B3 T5 G1 first M3W3d[1,2];M5W4d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,106,"B3 T5 G3 last M3W3d[1,3];M2W1d[0,1];M5W3d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,107,"B3 T5 G3 last M3W3d[0,2];M3W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,108,"B2 T5 G3 first M2W1d[0,1];M4W3d[1,3];M2W2d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,109,"B2 T5 G2 last M5W5d[1,2];M4W2d[0,1]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,110,"B2 T5 G2 last M5W4d[1,3];M2W1d[0,1]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,111,"B2 T5 G1 first M3W3d[1,3];M5W1d[0,2];M3W1d[1,3]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,112,"B3 T5 G2 first M4W3d[0,2];M2W1d[0,1];M4W2d[0,2]","[0, 1, 1]",4,,5,5,4,5,6,4
+design_informed,2024,113,"B3 T5 G2 first M2W2d[0,1];M3W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,114,"B3 T5 G1 last M3W2d[1,2];M4W2d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,115,"B3 T5 G2 first M5W2d[1,2];M5W2d[1,3];M2W2d[1,3]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,116,"B2 T5 G1 first M3W3d[1,3];M5W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,117,"B2 T5 G2 first M2W2d[1,2];M2W2d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,118,"B2 T5 G1 last M5W5d[0,2];M3W2d[0,1]","[0, 1]",4,5,4,5,4,5,6,4
+design_informed,2024,119,"B2 T5 G1 first M4W4d[0,1];M3W1d[0,1]","[0, 0]",5,5,5,5,5,5,6,5
+design_informed,2024,120,"B2 T5 G1 last M2W1d[0,1];M4W3d[0,1]","[1, 1]",3,3,3,3,3,3,6,3
+design_informed,2024,121,"B3 T5 G3 first M5W4d[1,2];M5W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,122,"B3 T5 G3 last M3W1d[0,2];M3W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,123,"B2 T5 G3 last M2W1d[1,2];M4W3d[0,1]","[1, 1]",3,3,3,3,4,3,6,3
+design_informed,2024,124,"B2 T5 G2 first M4W2d[1,2];M3W1d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,125,"B2 T5 G2 last M2W1d[0,1];M4W4d[0,2]","[0, 0]",5,5,5,5,5,5,6,5
+design_informed,2024,126,"B2 T5 G1 last M5W3d[0,2];M5W3d[0,1];M2W1d[0,1]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,127,"B2 T5 G1 first M2W1d[0,1];M2W2d[1,3];M3W1d[0,2]","[0, 1, 1]",4,,4,6,4,5,6,4
+design_informed,2024,128,"B2 T5 G2 first M5W3d[0,1];M2W1d[1,2]","[1, 1]",4,4,4,4,4,5,6,4
+design_informed,2024,129,"B2 T5 G3 last M4W3d[0,1];M5W3d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,130,"B2 T5 G1 first M4W2d[1,2];M3W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,131,"B3 T5 G2 last M3W1d[1,3];M2W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,132,"B2 T5 G3 last M4W4d[0,2];M3W2d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,133,"B3 T5 G3 first M4W1d[1,3];M3W3d[0,2];M3W3d[0,1]","[1, 1, 1]",4,,4,4,5,5,6,4
+design_informed,2024,134,"B2 T5 G2 last M2W2d[0,1];M5W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,135,"B2 T5 G1 first M3W2d[0,2];M5W1d[1,2];M3W3d[1,3]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,136,"B2 T5 G2 last M3W1d[0,1];M4W1d[0,1]","[1, 1]",3,3,3,3,3,3,3,3
+design_informed,2024,137,"B2 T5 G2 last M2W1d[0,1];M4W3d[1,2];M2W1d[1,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,138,"B2 T5 G2 first M4W4d[0,2];M3W3d[0,1]","[1, 1]",4,5,4,4,4,4,5,4
+design_informed,2024,139,"B3 T5 G1 last M3W1d[1,2];M2W1d[0,1]","[1, 1]",1,1,2,1,1,1,1,1
+design_informed,2024,140,"B2 T5 G2 last M4W3d[0,2];M3W2d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,141,"B3 T5 G1 first M3W1d[0,2];M5W2d[0,2]","[1, 1]",3,3,3,3,3,3,5,3
+design_informed,2024,142,"B2 T5 G1 last M5W3d[0,1];M4W4d[0,1];M3W1d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,143,"B2 T5 G2 last M3W1d[0,2];M4W4d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,144,"B2 T5 G1 last M2W1d[0,2];M3W1d[0,2]","[0, 0]",4,4,4,4,4,4,4,4
+design_informed,2024,145,"B2 T5 G2 last M4W4d[0,2];M4W1d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,146,"B3 T5 G2 last M4W2d[0,2];M3W3d[1,2];M4W1d[0,2]","[1, 1, 0]",5,,6,6,5,6,6,6
+design_informed,2024,147,"B3 T5 G3 last M5W1d[1,2];M2W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,148,"B3 T5 G1 first M3W1d[0,2];M5W3d[0,1];M2W1d[0,2]","[1, 0, 1]",3,,4,4,4,4,6,4
+design_informed,2024,149,"B2 T5 G1 last M3W3d[1,3];M5W5d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,150,"B3 T5 G2 last M3W2d[0,2];M4W3d[1,3];M5W5d[0,1]","[1, 1, 0]",5,,6,6,5,6,6,6
+design_informed,2024,151,"B2 T5 G1 last M4W2d[0,1];M2W2d[0,2]","[1, 1]",3,3,3,3,3,3,6,3
+design_informed,2024,152,"B3 T5 G1 first M5W4d[0,2];M4W2d[1,3];M3W3d[1,3]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,153,"B3 T5 G1 last M2W2d[1,3];M4W2d[0,1]","[1, 1]",3,3,3,3,3,3,6,4
+design_informed,2024,154,"B2 T5 G1 last M2W2d[1,2];M3W3d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,155,"B2 T5 G1 first M2W2d[1,2];M5W4d[0,1]","[1, 0]",5,6,6,6,5,5,6,6
+design_informed,2024,156,"B3 T5 G2 first M3W3d[0,1];M3W2d[0,2];M2W1d[1,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,157,"B2 T5 G3 first M4W4d[0,1];M2W1d[0,1];M3W2d[0,1]","[1, 0, 1]",5,,6,5,6,6,6,6
+design_informed,2024,158,"B3 T5 G1 last M4W4d[0,1];M2W1d[1,2];M5W4d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,159,"B3 T5 G1 first M4W3d[0,2];M4W2d[1,3]","[0, 1]",4,4,5,5,4,5,6,5
+design_informed,2024,160,"B2 T5 G1 first M2W2d[1,2];M3W1d[0,1]","[1, 0]",4,5,4,5,4,4,6,5
+design_informed,2024,161,"B3 T5 G3 first M2W2d[0,2];M3W2d[0,1]","[0, 0]",5,5,5,5,5,5,5,5
+design_informed,2024,162,"B3 T5 G2 first M2W1d[1,2];M4W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,163,"B2 T5 G1 last M3W3d[1,2];M5W3d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,164,"B3 T5 G3 first M3W3d[1,2];M4W1d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,165,"B2 T5 G3 last M5W3d[1,2];M4W2d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,166,"B2 T5 G3 last M4W2d[0,1];M4W4d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,167,"B2 T5 G2 first M2W2d[0,2];M4W1d[0,2]","[1, 1]",3,4,3,3,4,4,4,3
+design_informed,2024,168,"B2 T5 G1 last M2W2d[0,1];M5W5d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,169,"B2 T5 G3 last M5W2d[1,2];M4W2d[1,2];M4W4d[0,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,170,"B2 T5 G1 first M4W2d[1,3];M3W3d[0,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,171,"B2 T5 G1 last M5W2d[1,3];M5W5d[0,2];M2W2d[1,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,172,"B2 T5 G3 last M5W1d[0,1];M2W1d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,173,"B3 T5 G1 first M3W2d[1,3];M5W4d[1,2];M2W2d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,174,"B3 T5 G2 last M3W3d[1,3];M5W4d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,175,"B3 T5 G1 last M4W2d[1,2];M3W3d[0,2];M4W3d[0,2]","[1, 0, 0]",5,,5,5,5,5,6,5
+design_informed,2024,176,"B2 T5 G3 last M2W1d[0,2];M5W4d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,177,"B2 T5 G2 first M3W2d[0,2];M4W1d[0,1]","[0, 1]",4,5,5,5,4,5,5,5
+design_informed,2024,178,"B2 T5 G3 last M5W1d[1,2];M5W4d[0,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,179,"B2 T5 G1 first M4W2d[1,2];M4W1d[0,1]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,180,"B3 T5 G1 first M5W3d[0,2];M4W1d[0,1]","[1, 0]",3,4,4,4,3,4,5,4
+design_informed,2024,181,"B2 T5 G3 last M4W3d[0,1];M2W2d[0,1];M5W2d[0,2]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,182,"B3 T5 G3 first M2W1d[1,2];M5W2d[0,2];M4W2d[1,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,183,"B2 T5 G3 last M2W2d[1,2];M2W2d[0,2];M4W1d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,184,"B3 T5 G3 first M5W2d[0,1];M5W1d[0,2]","[1, 1]",4,4,4,4,4,4,5,4
+design_informed,2024,185,"B3 T5 G1 last M3W2d[0,2];M5W5d[0,1]","[1, 0]",3,3,4,4,3,4,4,4
+design_informed,2024,186,"B3 T5 G3 first M3W1d[1,3];M3W3d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,187,"B3 T5 G1 last M5W2d[0,2];M3W1d[1,3]","[0, 1]",3,3,4,4,3,4,4,4
+design_informed,2024,188,"B3 T5 G3 last M4W2d[0,2];M5W1d[1,3];M3W3d[1,3]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,189,"B2 T5 G1 last M5W3d[0,1];M5W5d[0,1]","[0, 1]",5,6,6,6,5,6,6,6
+design_informed,2024,190,"B3 T5 G2 last M5W3d[1,2];M5W4d[0,1];M5W1d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,191,"B2 T5 G3 first M5W5d[0,2];M4W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,192,"B2 T5 G1 last M4W1d[0,1];M3W1d[1,2];M4W1d[0,1]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,193,"B3 T5 G2 first M4W3d[1,2];M3W1d[0,1]","[1, 1]",4,4,5,5,4,5,5,5
+design_informed,2024,194,"B3 T5 G2 last M2W2d[1,2];M5W2d[0,1]","[1, 0]",5,5,5,5,5,5,6,5
+design_informed,2024,195,"B3 T5 G2 last M4W2d[0,1];M5W4d[0,1]","[0, 1]",4,4,5,4,4,4,6,4
+design_informed,2024,196,"B3 T5 G2 first M2W2d[0,1];M5W2d[0,1]","[0, 1]",3,4,4,3,3,3,4,3
+design_informed,2024,197,"B3 T5 G2 last M2W1d[0,2];M3W3d[1,2]","[1, 1]",3,3,4,4,3,4,6,4
+design_informed,2024,198,"B3 T5 G1 first M5W5d[0,2];M3W3d[0,2]","[0, 1]",3,3,4,4,3,4,6,3
+design_informed,2024,199,"B2 T5 G1 first M2W2d[0,1];M5W1d[0,2]","[0, 1]",4,4,4,4,4,4,5,4
+design_informed,2024,200,"B2 T5 G2 first M4W3d[0,1];M2W2d[1,2]","[0, 1]",5,6,6,6,5,6,6,5
+design_informed,2024,201,"B3 T5 G2 first M3W3d[0,1];M5W1d[0,1]","[1, 1]",3,3,3,3,3,3,5,3
+design_informed,2024,202,"B3 T5 G2 last M4W2d[0,2];M3W2d[1,3];M2W1d[0,1]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,203,"B3 T5 G1 first M5W5d[1,3];M5W4d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,204,"B3 T5 G3 first M4W3d[1,3];M3W2d[0,2]","[1, 1]",5,6,6,6,5,6,6,6
+design_informed,2024,205,"B2 T5 G3 first M3W1d[0,1];M2W2d[0,1];M5W1d[1,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,206,"B3 T5 G2 last M5W4d[0,2];M5W1d[0,2]","[1, 1]",4,4,4,4,4,4,4,4
+design_informed,2024,207,"B3 T5 G1 first M3W1d[1,2];M2W2d[0,2]","[1, 0]",2,2,3,3,2,3,3,2
+design_informed,2024,208,"B3 T5 G2 first M4W4d[0,1];M3W3d[0,2]","[1, 0]",3,4,4,5,3,5,6,4
+design_informed,2024,209,"B3 T5 G1 first M3W2d[0,1];M3W1d[0,1]","[0, 1]",2,3,3,3,2,3,3,3
+design_informed,2024,210,"B2 T5 G2 last M4W1d[1,2];M2W2d[1,3]","[1, 1]",5,5,5,6,5,5,6,5
+design_informed,2024,211,"B2 T5 G3 last M5W5d[0,1];M3W3d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,212,"B3 T5 G3 last M3W2d[1,2];M5W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,213,"B3 T5 G3 first M3W3d[1,2];M5W3d[0,1];M4W4d[0,2]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,214,"B3 T5 G3 first M3W3d[1,3];M3W2d[1,2]","[1, 1]",5,6,6,6,5,6,6,6
+design_informed,2024,215,"B2 T5 G3 last M2W2d[1,2];M2W2d[0,1];M4W4d[0,1]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,216,"B2 T5 G3 last M3W1d[1,3];M2W2d[0,2]","[1, 1]",3,3,3,3,3,4,6,3
+design_informed,2024,217,"B3 T5 G3 last M3W3d[1,2];M2W2d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,218,"B2 T5 G2 first M3W3d[0,2];M3W3d[0,1];M3W1d[1,3]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,219,"B3 T5 G2 last M2W1d[1,3];M3W3d[1,2];M2W2d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,220,"B2 T5 G3 first M3W1d[1,3];M5W4d[1,3];M2W2d[0,1]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,221,"B2 T5 G1 last M5W5d[1,3];M5W1d[0,1];M2W1d[1,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,222,"B2 T5 G1 last M3W1d[0,1];M5W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,223,"B3 T5 G1 first M4W3d[0,2];M5W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,224,"B3 T5 G2 last M3W1d[0,2];M2W1d[0,1];M2W2d[0,1]","[1, 0, 0]",4,,4,4,4,4,6,4
+design_informed,2024,225,"B2 T5 G3 first M3W3d[0,1];M4W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,226,"B3 T5 G3 first M2W2d[0,2];M2W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,227,"B3 T5 G3 last M2W2d[1,3];M5W1d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,228,"B2 T5 G2 last M2W1d[1,2];M5W5d[1,3];M3W2d[0,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,229,"B3 T5 G2 last M3W3d[1,3];M2W2d[1,3];M5W4d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,230,"B3 T5 G2 last M2W2d[0,2];M3W2d[0,1];M3W1d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,231,"B3 T5 G2 first M4W3d[0,1];M2W1d[1,3];M3W1d[1,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,232,"B3 T5 G3 first M3W2d[0,2];M5W5d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,233,"B3 T5 G3 last M3W3d[0,2];M2W1d[1,2]","[1, 1]",2,2,3,3,2,3,6,3
+design_informed,2024,234,"B2 T5 G2 last M2W2d[1,2];M2W1d[1,2]","[1, 1]",4,4,4,4,4,4,6,4
+design_informed,2024,235,"B3 T5 G3 last M4W3d[0,2];M2W2d[0,1]","[1, 1]",3,3,3,3,3,3,6,3
+design_informed,2024,236,"B2 T5 G2 first M2W2d[1,3];M4W4d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,237,"B2 T5 G1 first M3W2d[1,2];M3W3d[1,3]","[1, 1]",5,6,5,6,5,6,6,6
+design_informed,2024,238,"B2 T5 G3 last M2W1d[1,3];M5W1d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,239,"B2 T5 G2 first M2W1d[1,2];M2W1d[1,3];M5W4d[1,3]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,240,"B3 T5 G1 last M2W2d[1,2];M2W2d[0,2];M4W2d[0,2]","[1, 1, 0]",3,,4,4,3,4,6,4
+design_informed,2024,241,"B3 T5 G3 first M5W2d[1,2];M3W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,242,"B3 T5 G3 first M5W5d[1,2];M5W1d[0,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,243,"B3 T5 G1 last M3W1d[1,2];M3W2d[0,2];M3W3d[1,3]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,244,"B3 T5 G2 first M5W3d[0,1];M4W1d[1,3]","[1, 1]",4,4,4,4,4,4,4,4
+design_informed,2024,245,"B2 T5 G2 first M2W1d[1,2];M5W1d[1,2];M3W1d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,246,"B2 T5 G1 first M3W3d[0,1];M3W1d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,247,"B3 T5 G1 last M3W2d[0,2];M4W2d[0,2]","[0, 0]",4,4,4,4,4,4,5,4
+design_informed,2024,248,"B2 T5 G3 first M5W4d[1,2];M2W2d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,249,"B3 T5 G3 last M5W3d[1,2];M3W2d[1,2];M4W1d[0,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,250,"B3 T5 G2 first M4W3d[1,2];M4W3d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,251,"B3 T5 G1 first M3W1d[0,1];M2W2d[1,2]","[1, 1]",2,3,3,3,2,3,6,2
+design_informed,2024,252,"B3 T5 G3 first M3W3d[0,2];M5W1d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,253,"B3 T5 G3 first M2W2d[0,2];M4W4d[0,1];M4W4d[0,1]","[0, 0, 1]",5,,6,6,5,6,6,6
+design_informed,2024,254,"B3 T5 G2 first M2W1d[0,2];M4W1d[1,3];M2W2d[1,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,255,"B3 T5 G2 last M4W2d[0,2];M3W1d[1,3]","[0, 1]",4,4,4,4,4,4,4,4
+design_informed,2024,256,"B3 T5 G3 first M2W1d[1,2];M5W4d[0,2]","[1, 0]",5,5,6,6,5,6,6,6
+design_informed,2024,257,"B3 T5 G1 first M5W4d[1,3];M5W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,258,"B3 T5 G2 first M2W1d[1,2];M4W4d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,259,"B2 T5 G1 first M2W1d[1,2];M2W2d[0,1]","[1, 0]",3,3,3,3,3,4,3,3
+design_informed,2024,260,"B2 T5 G2 first M4W2d[1,3];M5W2d[0,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,261,"B3 T5 G3 first M4W2d[0,1];M3W2d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,262,"B3 T5 G3 first M4W2d[0,1];M4W2d[0,2];M2W2d[0,1]","[1, 0, 0]",5,,6,6,5,6,6,6
+design_informed,2024,263,"B3 T5 G3 first M5W3d[1,3];M4W1d[0,1];M5W1d[0,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,264,"B3 T5 G1 last M5W2d[1,2];M5W5d[1,2];M2W1d[1,3]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,265,"B3 T5 G1 last M2W1d[0,1];M2W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,266,"B2 T5 G1 first M2W1d[0,1];M5W2d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,267,"B2 T5 G2 first M5W2d[1,3];M4W1d[0,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,268,"B2 T5 G1 last M4W1d[0,1];M3W3d[0,1]","[0, 1]",4,4,4,4,4,4,6,4
+design_informed,2024,269,"B3 T5 G1 last M4W1d[0,1];M3W2d[0,2];M3W2d[0,2]","[0, 1, 0]",4,,4,4,4,4,5,4
+design_informed,2024,270,"B3 T5 G2 last M3W2d[1,3];M2W2d[0,1]","[1, 1]",3,4,3,4,3,4,4,4
+design_informed,2024,271,"B2 T5 G1 last M4W3d[1,2];M4W4d[1,3];M3W2d[0,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,272,"B3 T5 G2 first M5W2d[1,2];M4W1d[0,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,273,"B3 T5 G1 first M5W1d[0,1];M5W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,274,"B3 T5 G2 first M4W4d[1,3];M5W1d[0,2];M5W4d[1,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,275,"B3 T5 G1 last M4W2d[1,2];M2W1d[1,2];M2W2d[0,1]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,276,"B3 T5 G3 first M5W5d[1,3];M5W3d[0,1];M5W4d[0,1]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,277,"B2 T5 G1 first M3W1d[1,3];M4W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,278,"B2 T5 G1 first M2W1d[1,3];M4W3d[1,2];M4W1d[1,3]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,279,"B2 T5 G1 last M2W1d[1,3];M3W2d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,280,"B2 T5 G1 last M4W4d[0,2];M3W2d[1,2];M5W2d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,281,"B2 T5 G2 first M2W2d[0,1];M5W4d[1,3];M4W2d[1,3]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,282,"B3 T5 G1 first M4W4d[1,3];M2W1d[0,1];M5W5d[0,1]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,283,"B2 T5 G1 last M5W4d[1,2];M5W2d[1,3];M4W1d[1,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,284,"B2 T5 G3 first M3W2d[1,2];M2W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,285,"B2 T5 G2 last M2W2d[1,2];M3W1d[1,2]","[1, 1]",4,4,5,5,4,5,6,5
+design_informed,2024,286,"B3 T5 G2 first M4W1d[0,1];M2W1d[0,2]","[1, 1]",2,2,3,2,2,3,2,2
+design_informed,2024,287,"B3 T5 G1 first M2W1d[0,1];M5W2d[0,1]","[1, 1]",2,3,3,3,3,3,3,3
+design_informed,2024,288,"B3 T5 G1 last M4W3d[0,2];M5W4d[0,1]","[1, 1]",3,3,3,3,3,3,4,3
+design_informed,2024,289,"B2 T5 G3 last M5W3d[1,2];M3W3d[1,2];M4W2d[1,3]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,290,"B2 T5 G2 last M4W2d[1,3];M2W1d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,291,"B3 T5 G2 first M5W1d[0,1];M5W3d[0,1];M5W4d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,292,"B3 T5 G1 first M3W3d[1,3];M2W1d[0,1]","[1, 1]",2,3,2,3,2,3,3,2
+design_informed,2024,293,"B2 T5 G3 first M3W2d[1,2];M5W2d[1,3];M2W2d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,294,"B3 T5 G1 last M3W2d[1,3];M5W1d[0,1];M2W1d[0,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,295,"B3 T5 G1 last M2W2d[0,2];M3W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,296,"B2 T5 G3 last M5W2d[0,2];M4W4d[0,2];M3W2d[1,2]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,297,"B2 T5 G3 first M5W5d[1,2];M2W1d[0,2];M4W1d[0,1]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,298,"B3 T5 G3 first M2W1d[1,3];M2W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,299,"B2 T5 G2 last M4W2d[0,2];M3W3d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,300,"B3 T5 G2 last M3W1d[0,2];M2W1d[1,3]","[1, 1]",1,1,2,1,1,1,1,1
+design_informed,2024,301,"B3 T5 G3 first M3W3d[0,1];M4W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,302,"B3 T5 G3 last M5W2d[0,2];M3W1d[0,1]","[0, 1]",5,5,6,6,5,6,6,6
+design_informed,2024,303,"B3 T5 G1 last M5W4d[1,3];M5W4d[0,1];M3W2d[0,1]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,304,"B2 T5 G1 first M3W2d[0,2];M4W2d[0,1];M3W2d[1,3]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,305,"B2 T5 G2 first M5W1d[1,2];M3W3d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,306,"B2 T5 G1 last M4W3d[1,2];M3W3d[0,1]","[1, 1]",5,5,6,5,5,5,6,5
+design_informed,2024,307,"B2 T5 G3 last M3W2d[0,1];M4W3d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,308,"B2 T5 G2 last M3W2d[1,2];M5W5d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,309,"B3 T5 G1 first M4W3d[0,1];M4W3d[0,1]","[1, 0]",3,3,4,4,3,4,5,4
+design_informed,2024,310,"B2 T5 G1 last M3W1d[0,2];M2W2d[0,1]","[1, 0]",3,3,3,3,3,3,6,3
+design_informed,2024,311,"B2 T5 G1 last M5W1d[1,2];M5W3d[0,2];M3W2d[1,3]","[1, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,312,"B3 T5 G3 last M4W3d[1,2];M2W1d[1,3]","[1, 1]",5,5,5,5,5,5,6,5
+design_informed,2024,313,"B2 T5 G2 first M5W1d[1,2];M5W2d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,314,"B3 T5 G1 last M2W2d[0,1];M2W2d[1,3]","[0, 1]",3,3,3,3,3,3,6,3
+design_informed,2024,315,"B2 T5 G2 last M3W3d[1,2];M3W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,316,"B2 T5 G2 first M4W2d[0,2];M2W2d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,317,"B2 T5 G2 last M5W2d[0,2];M2W2d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,318,"B3 T5 G3 last M2W1d[1,2];M5W4d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,319,"B2 T5 G1 first M2W1d[0,2];M3W2d[1,3];M5W1d[0,1]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,320,"B2 T5 G1 first M5W1d[1,2];M2W1d[1,2]","[1, 1]",4,4,4,4,4,4,5,4
+design_informed,2024,321,"B3 T5 G3 first M2W1d[0,2];M5W3d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,322,"B2 T5 G1 first M5W4d[1,2];M4W4d[1,3];M4W3d[0,1]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,323,"B3 T5 G1 first M4W2d[0,1];M4W3d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,324,"B2 T5 G1 first M2W1d[1,3];M4W3d[1,2]","[1, 1]",5,5,5,6,5,6,6,5
+design_informed,2024,325,"B3 T5 G1 last M2W2d[0,2];M5W5d[0,1]","[1, 1]",2,3,2,3,3,3,3,3
+design_informed,2024,326,"B3 T5 G1 last M4W2d[0,2];M2W2d[1,3];M5W1d[0,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,327,"B3 T5 G1 last M5W1d[0,2];M5W1d[1,2];M4W2d[0,2]","[1, 1, 1]",4,,4,4,5,5,4,4
+design_informed,2024,328,"B2 T5 G3 last M5W4d[0,1];M5W1d[0,1]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,329,"B2 T5 G1 first M3W1d[1,2];M5W3d[0,1]","[1, 1]",4,4,4,4,5,4,5,4
+design_informed,2024,330,"B2 T5 G1 first M3W3d[1,3];M5W4d[0,1]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,331,"B2 T5 G1 first M2W2d[1,3];M2W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,332,"B3 T5 G1 first M3W3d[1,2];M5W5d[0,2]","[1, 1]",3,4,4,4,3,4,6,4
+design_informed,2024,333,"B2 T5 G1 last M3W1d[1,3];M3W2d[0,1]","[1, 0]",3,3,4,4,3,4,4,4
+design_informed,2024,334,"B3 T5 G2 last M3W1d[1,3];M2W2d[0,1];M4W4d[1,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,335,"B3 T5 G3 last M4W3d[0,2];M5W4d[1,3]","[1, 1]",5,6,6,6,5,6,6,6
+design_informed,2024,336,"B3 T5 G2 first M4W2d[1,2];M2W1d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,337,"B3 T5 G3 last M5W5d[1,3];M4W4d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,338,"B2 T5 G1 first M2W2d[0,2];M5W1d[1,2]","[1, 1]",4,4,4,4,4,4,5,4
+design_informed,2024,339,"B2 T5 G3 first M5W5d[0,1];M3W3d[0,1]","[1, 0]",5,6,6,6,5,6,6,6
+design_informed,2024,340,"B2 T5 G3 last M5W1d[1,2];M3W3d[1,3];M5W4d[0,1]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,341,"B2 T5 G2 first M3W1d[1,2];M4W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,342,"B3 T5 G3 first M2W1d[1,2];M3W1d[1,3];M2W1d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,343,"B2 T5 G3 last M5W4d[1,2];M4W1d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,344,"B3 T5 G3 last M4W3d[0,1];M2W1d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,345,"B3 T5 G2 first M4W4d[1,3];M2W2d[0,2];M4W3d[1,2]","[1, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,346,"B3 T5 G2 first M2W2d[0,1];M3W3d[1,3]","[0, 1]",4,4,4,4,4,4,6,4
+design_informed,2024,347,"B3 T5 G2 last M4W4d[1,2];M3W3d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,348,"B3 T5 G2 first M3W3d[0,2];M5W4d[1,2]","[1, 1]",4,5,5,5,4,5,6,5
+design_informed,2024,349,"B3 T5 G3 last M5W4d[0,1];M2W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,350,"B3 T5 G3 first M4W1d[0,1];M2W1d[1,2];M2W2d[0,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,351,"B2 T5 G2 first M3W2d[1,3];M5W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,352,"B2 T5 G1 last M5W1d[1,2];M4W4d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,353,"B2 T5 G2 first M5W2d[0,1];M2W1d[1,2]","[1, 1]",4,4,4,4,4,5,6,4
+design_informed,2024,354,"B3 T5 G1 first M5W1d[0,2];M2W1d[1,3]","[1, 1]",3,3,3,3,3,3,3,3
+design_informed,2024,355,"B3 T5 G3 last M2W1d[0,1];M5W1d[1,2]","[0, 1]",4,4,6,4,4,4,4,4
+design_informed,2024,356,"B3 T5 G3 first M4W4d[1,2];M4W4d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,357,"B2 T5 G3 last M3W2d[0,2];M5W4d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,358,"B3 T5 G3 last M4W2d[0,2];M4W3d[0,1];M4W3d[1,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,359,"B3 T5 G1 first M5W1d[0,2];M3W1d[1,3];M4W4d[1,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,360,"B2 T5 G1 last M5W2d[1,3];M4W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,361,"B2 T5 G3 last M4W2d[0,1];M3W3d[0,2]","[1, 1]",4,5,4,4,5,5,6,5
+design_informed,2024,362,"B3 T5 G2 last M5W4d[1,2];M5W3d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,363,"B3 T5 G1 last M3W1d[1,3];M3W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,364,"B3 T5 G1 last M3W1d[1,3];M3W2d[0,2];M4W4d[1,3]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,365,"B3 T5 G2 first M3W3d[1,3];M4W4d[1,3]","[1, 1]",5,6,6,6,5,6,6,5
+design_informed,2024,366,"B3 T5 G3 first M5W3d[1,2];M5W3d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,367,"B2 T5 G1 first M4W3d[0,1];M2W1d[0,2]","[1, 1]",3,3,3,3,3,3,6,3
+design_informed,2024,368,"B3 T5 G3 first M2W1d[1,3];M4W1d[0,1]","[1, 1]",2,2,2,2,2,2,4,2
+design_informed,2024,369,"B2 T5 G2 first M5W4d[0,1];M4W3d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,370,"B2 T5 G1 first M2W1d[0,1];M4W1d[1,3];M4W3d[1,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,371,"B3 T5 G3 last M4W3d[1,3];M3W1d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,372,"B2 T5 G1 first M5W2d[0,1];M3W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,373,"B3 T5 G1 first M2W1d[0,1];M3W2d[1,3];M2W1d[1,2]","[0, 1, 1]",3,,4,4,3,4,6,4
+design_informed,2024,374,"B2 T5 G2 first M3W3d[0,2];M5W1d[1,2]","[0, 1]",5,5,5,5,6,6,5,5
+design_informed,2024,375,"B3 T5 G1 first M3W3d[0,1];M5W4d[0,1]","[0, 1]",3,3,4,3,3,3,4,3
+design_informed,2024,376,"B3 T5 G1 last M3W3d[1,3];M2W2d[1,2]","[1, 1]",3,4,4,4,3,4,6,3
+design_informed,2024,377,"B2 T5 G2 first M3W1d[0,1];M2W1d[1,2];M4W1d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,378,"B3 T5 G2 last M4W3d[0,1];M5W3d[0,2];M3W2d[1,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+design_informed,2024,379,"B3 T5 G2 last M3W3d[0,1];M5W5d[1,2]","[1, 1]",4,5,5,5,4,5,6,5
+design_informed,2024,380,"B2 T5 G3 last M5W2d[1,3];M3W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,381,"B3 T5 G1 last M4W3d[1,2];M3W3d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,382,"B2 T5 G3 last M4W1d[1,3];M3W1d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+design_informed,2024,383,"B3 T5 G3 last M5W2d[0,1];M4W2d[0,1]","[1, 1]",3,3,4,4,3,4,6,4
+design_informed,2024,384,"B2 T5 G2 last M3W1d[0,2];M4W2d[0,1];M4W2d[0,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,385,"B3 T5 G1 last M2W1d[0,2];M3W3d[0,1]","[0, 0]",3,3,3,3,3,3,3,3
+design_informed,2024,386,"B2 T5 G2 first M2W1d[1,3];M5W2d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,387,"B3 T5 G2 last M2W2d[1,3];M3W2d[0,1];M4W2d[1,2]","[1, 1, 1]",4,,5,6,5,5,6,6
+design_informed,2024,388,"B2 T5 G2 first M3W1d[1,3];M3W1d[0,2];M2W1d[0,1]","[1, 1, 1]",4,,5,4,5,4,6,4
+design_informed,2024,389,"B2 T5 G3 first M3W3d[0,1];M2W2d[0,1]","[1, 0]",4,5,5,5,4,5,6,5
+design_informed,2024,390,"B3 T5 G2 last M5W2d[0,1];M4W2d[0,1]","[0, 0]",5,5,5,5,5,5,6,5
+design_informed,2024,391,"B2 T5 G3 last M5W1d[1,3];M2W2d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+design_informed,2024,392,"B3 T5 G1 last M3W1d[0,2];M2W2d[1,2];M4W1d[0,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+design_informed,2024,393,"B3 T5 G3 first M5W5d[0,2];M5W1d[1,2]","[0, 1]",5,5,6,6,5,6,6,6
+design_informed,2024,394,"B3 T5 G1 last M5W2d[0,2];M2W1d[1,3];M3W3d[1,2]","[0, 1, 1]",4,,5,5,4,5,6,5
+design_informed,2024,395,"B2 T5 G3 first M2W2d[0,2];M5W1d[0,1]","[0, 1]",5,5,5,5,5,5,5,5
+design_informed,2024,396,"B2 T5 G2 first M3W3d[0,2];M2W1d[1,3];M5W4d[1,3]","[0, 0, 0]",6,,6,6,6,6,6,6
+design_informed,2024,397,"B3 T5 G1 last M2W1d[0,2];M3W2d[0,1]","[0, 1]",2,2,3,2,2,2,3,2
+design_informed,2024,398,"B3 T5 G1 last M4W4d[1,2];M3W1d[1,3];M4W4d[0,1]","[0, 1, 1]",6,,6,6,6,6,6,6
+design_informed,2024,399,"B3 T5 G2 first M2W2d[0,2];M3W2d[1,2]","[1, 1]",3,4,4,4,3,4,4,4
+held_out,31415,0,"B2 T5 G3 first M4W1d[1,3];M3W2d[1,2];M5W4d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,1,"B2 T5 G3 last M5W5d[0,2];M4W4d[1,2];M4W3d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,2,"B2 T5 G3 first M3W2d[0,2];M2W2d[0,1]","[1, 0]",4,5,5,5,4,5,6,5
+held_out,31415,3,"B2 T5 G3 last M4W3d[0,2];M2W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,4,"B2 T5 G2 last M2W1d[0,2];M3W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,5,"B2 T5 G1 last M4W2d[0,2];M5W2d[1,2];M4W3d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,6,"B3 T5 G1 last M2W2d[0,1];M4W3d[0,2]","[1, 0]",3,3,3,3,3,3,6,3
+held_out,31415,7,"B3 T5 G1 first M2W1d[1,3];M2W2d[0,2];M2W1d[0,2]","[1, 1, 0]",2,,3,3,2,3,3,3
+held_out,31415,8,"B2 T5 G1 last M4W3d[1,2];M5W3d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,9,"B3 T5 G1 first M5W1d[0,2];M5W2d[0,2];M3W2d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,10,"B3 T5 G2 last M4W2d[0,2];M2W2d[0,1]","[1, 0]",3,3,4,4,3,4,4,4
+held_out,31415,11,"B2 T5 G1 first M5W4d[0,1];M4W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,12,"B3 T5 G2 first M5W5d[0,2];M3W1d[0,1];M5W3d[0,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,13,"B2 T5 G3 last M2W2d[0,1];M5W2d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,14,"B2 T5 G3 last M3W1d[0,2];M3W1d[1,3];M5W3d[1,3]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,15,"B3 T5 G1 first M3W3d[1,3];M4W1d[1,3]","[1, 1]",3,3,4,4,4,4,6,4
+held_out,31415,16,"B3 T5 G2 last M3W3d[1,3];M5W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,17,"B3 T5 G1 last M4W2d[0,2];M4W2d[1,2]","[0, 1]",4,4,4,4,4,4,6,4
+held_out,31415,18,"B3 T5 G2 first M4W4d[0,1];M5W1d[1,3];M4W4d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,19,"B3 T5 G1 first M2W2d[0,2];M5W3d[1,2];M3W2d[0,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,20,"B3 T5 G1 first M4W1d[0,1];M5W2d[1,2]","[1, 1]",4,4,4,5,4,5,6,5
+held_out,31415,21,"B3 T5 G3 first M2W2d[1,3];M2W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,22,"B3 T5 G3 first M2W1d[0,2];M5W2d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,23,"B3 T5 G3 last M5W1d[1,2];M2W1d[1,2]","[1, 1]",2,2,2,2,2,2,2,2
+held_out,31415,24,"B2 T5 G2 first M3W2d[1,2];M5W4d[0,1];M5W4d[0,1]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,25,"B2 T5 G3 first M4W3d[0,1];M3W3d[1,3]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,26,"B2 T5 G3 last M4W2d[0,2];M3W1d[1,3];M4W2d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,27,"B2 T5 G3 first M3W2d[0,2];M2W1d[1,3];M4W4d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,28,"B3 T5 G3 last M4W4d[1,2];M2W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,29,"B3 T5 G2 first M2W1d[0,2];M4W1d[1,2]","[1, 1]",2,2,2,2,2,2,4,2
+held_out,31415,30,"B3 T5 G2 last M2W2d[0,1];M2W1d[0,2]","[0, 1]",3,3,4,3,3,3,3,3
+held_out,31415,31,"B2 T5 G3 first M5W5d[0,1];M2W1d[0,2];M5W2d[0,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,32,"B3 T5 G3 last M2W2d[1,3];M4W3d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,33,"B2 T5 G3 last M2W2d[0,1];M3W3d[0,1]","[1, 1]",3,3,3,3,3,4,6,3
+held_out,31415,34,"B2 T5 G1 first M4W2d[1,2];M2W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,35,"B2 T5 G3 last M5W2d[1,2];M5W2d[1,3];M3W2d[0,1]","[1, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,36,"B3 T5 G3 last M3W1d[0,2];M5W3d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,37,"B3 T5 G3 first M4W3d[1,3];M2W2d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,38,"B2 T5 G1 last M5W4d[0,2];M4W1d[0,2]","[1, 1]",4,4,4,4,5,4,6,5
+held_out,31415,39,"B3 T5 G1 last M2W1d[1,2];M5W1d[1,3];M5W1d[0,1]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,40,"B2 T5 G3 last M3W3d[1,3];M2W1d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,41,"B3 T5 G3 first M3W2d[1,3];M2W1d[1,2];M5W2d[0,1]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,42,"B2 T5 G1 first M5W1d[0,1];M3W1d[1,2]","[0, 1]",5,5,5,5,5,5,6,5
+held_out,31415,43,"B3 T5 G1 last M2W1d[0,2];M5W4d[0,2]","[1, 1]",2,2,2,3,2,3,6,2
+held_out,31415,44,"B2 T5 G1 first M5W1d[1,3];M3W2d[0,1]","[1, 0]",5,5,6,5,6,5,5,5
+held_out,31415,45,"B2 T5 G3 first M4W4d[0,2];M4W3d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,46,"B3 T5 G3 first M4W3d[1,2];M5W1d[0,1]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,47,"B2 T5 G2 last M4W1d[0,2];M2W2d[0,2]","[1, 0]",4,4,4,4,5,4,6,5
+held_out,31415,48,"B3 T5 G2 last M5W1d[0,1];M2W2d[0,1]","[0, 1]",4,4,4,4,4,4,6,4
+held_out,31415,49,"B2 T5 G1 first M2W1d[1,2];M3W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,50,"B3 T5 G3 first M5W2d[1,3];M2W1d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,51,"B2 T5 G1 last M4W2d[0,1];M3W1d[1,2]","[1, 1]",3,3,3,3,3,3,4,3
+held_out,31415,52,"B3 T5 G3 last M2W2d[1,2];M2W1d[1,3];M4W2d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,53,"B2 T5 G3 last M4W3d[0,2];M4W1d[0,1];M3W2d[0,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,54,"B3 T5 G1 first M3W1d[0,2];M4W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,55,"B2 T5 G3 first M4W3d[0,1];M4W4d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,56,"B2 T5 G2 last M2W2d[0,1];M3W3d[0,2];M2W1d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,57,"B3 T5 G3 last M3W3d[0,1];M3W3d[0,1];M3W2d[0,2]","[1, 1, 0]",4,,6,6,4,6,6,6
+held_out,31415,58,"B3 T5 G1 last M4W4d[1,2];M4W2d[1,3];M3W1d[1,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,59,"B2 T5 G2 first M4W4d[0,2];M4W2d[1,3];M5W5d[0,1]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,60,"B3 T5 G1 first M3W1d[0,2];M5W3d[0,2]","[0, 1]",3,3,4,3,3,3,4,4
+held_out,31415,61,"B3 T5 G2 last M5W3d[1,2];M4W3d[0,1];M3W2d[0,1]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,62,"B3 T5 G3 last M3W2d[0,2];M3W3d[0,1]","[0, 0]",5,5,5,5,5,5,6,5
+held_out,31415,63,"B2 T5 G1 first M5W4d[0,2];M5W5d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,64,"B3 T5 G3 last M5W1d[0,1];M2W1d[0,2];M4W2d[1,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,65,"B3 T5 G2 first M2W1d[1,2];M5W4d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,66,"B2 T5 G2 first M2W1d[0,1];M4W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,67,"B3 T5 G1 last M5W2d[1,2];M5W3d[1,3];M2W2d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,68,"B3 T5 G2 last M5W1d[0,1];M3W3d[1,3];M4W3d[0,1]","[1, 1, 0]",5,,6,6,6,6,6,6
+held_out,31415,69,"B2 T5 G2 first M4W4d[0,1];M2W2d[1,3]","[0, 1]",5,6,5,6,5,6,6,5
+held_out,31415,70,"B2 T5 G2 first M3W1d[1,2];M2W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,71,"B3 T5 G3 first M2W1d[0,2];M2W1d[0,1]","[1, 0]",4,4,5,5,4,5,5,5
+held_out,31415,72,"B2 T5 G1 last M3W2d[0,2];M3W1d[0,1]","[1, 1]",3,3,3,3,3,3,3,3
+held_out,31415,73,"B2 T5 G3 last M3W3d[0,1];M2W2d[0,1]","[1, 0]",4,5,5,5,4,5,6,5
+held_out,31415,74,"B3 T5 G3 first M4W2d[1,3];M2W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,75,"B3 T5 G1 first M2W2d[1,2];M3W2d[0,2];M5W2d[0,1]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,76,"B2 T5 G3 last M3W3d[0,2];M5W4d[1,3]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,77,"B3 T5 G2 last M5W4d[1,3];M4W2d[0,1];M4W4d[0,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,78,"B2 T5 G2 last M3W3d[0,2];M3W3d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,79,"B2 T5 G1 first M3W2d[1,2];M3W1d[0,1];M4W3d[0,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,80,"B3 T5 G3 last M5W5d[1,2];M5W2d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,81,"B3 T5 G2 last M4W4d[0,2];M5W3d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,82,"B3 T5 G2 first M2W2d[0,2];M5W5d[0,2];M2W1d[1,2]","[1, 0, 1]",4,,5,5,4,5,6,4
+held_out,31415,83,"B2 T5 G2 last M3W3d[1,3];M4W3d[1,3]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,84,"B3 T5 G1 last M2W2d[0,2];M3W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,85,"B2 T5 G3 last M3W1d[0,2];M3W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,86,"B2 T5 G1 first M4W4d[1,2];M3W1d[1,2];M3W1d[0,1]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,87,"B3 T5 G2 last M3W2d[1,2];M4W3d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,88,"B2 T5 G1 first M2W2d[0,1];M4W1d[1,2];M3W3d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,89,"B3 T5 G3 first M4W1d[1,3];M5W2d[0,2];M2W2d[0,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,90,"B2 T5 G3 last M5W4d[0,1];M4W1d[0,1];M2W1d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,91,"B2 T5 G1 last M3W1d[1,3];M5W1d[1,2]","[1, 1]",3,3,3,3,3,3,4,3
+held_out,31415,92,"B3 T5 G1 last M3W3d[1,2];M5W1d[1,2];M3W1d[1,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,93,"B2 T5 G3 first M3W3d[0,2];M2W1d[1,2]","[1, 1]",4,4,4,4,4,4,5,4
+held_out,31415,94,"B2 T5 G1 last M4W4d[1,3];M2W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,95,"B3 T5 G3 first M4W4d[1,3];M2W2d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,96,"B3 T5 G1 last M2W1d[1,3];M3W2d[0,2];M4W2d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,97,"B3 T5 G2 last M4W2d[0,1];M3W2d[0,1]","[1, 0]",3,3,5,5,3,5,5,5
+held_out,31415,98,"B3 T5 G3 last M4W2d[0,2];M3W1d[1,2]","[0, 1]",5,5,5,5,5,5,5,5
+held_out,31415,99,"B2 T5 G3 last M3W2d[0,2];M5W5d[0,2]","[1, 1]",5,6,5,5,5,5,6,5
+held_out,31415,100,"B3 T5 G3 last M4W1d[0,1];M5W5d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,101,"B3 T5 G2 first M5W1d[0,1];M4W3d[1,2];M4W3d[1,3]","[1, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,102,"B2 T5 G3 last M4W4d[1,3];M2W2d[1,2];M4W4d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,103,"B2 T5 G1 first M3W2d[1,2];M5W1d[0,2];M2W2d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,104,"B2 T5 G3 first M5W5d[0,2];M3W1d[0,2]","[1, 0]",5,6,6,6,6,6,6,6
+held_out,31415,105,"B3 T5 G2 last M3W3d[1,2];M3W1d[1,3];M5W1d[1,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,106,"B2 T5 G1 last M5W4d[1,2];M4W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,107,"B2 T5 G2 first M2W2d[1,3];M2W2d[1,3]","[1, 1]",4,6,6,6,4,6,6,6
+held_out,31415,108,"B2 T5 G1 first M5W5d[1,2];M4W4d[1,3];M2W1d[1,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,109,"B2 T5 G3 first M3W2d[0,2];M4W3d[0,1]","[1, 0]",5,6,6,6,5,6,6,6
+held_out,31415,110,"B3 T5 G1 last M5W2d[0,1];M5W5d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,111,"B3 T5 G2 last M3W2d[1,3];M4W4d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,112,"B2 T5 G2 last M3W1d[1,3];M4W4d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,113,"B2 T5 G1 first M2W2d[0,1];M4W2d[0,2]","[0, 0]",4,4,4,4,4,4,5,4
+held_out,31415,114,"B2 T5 G3 last M2W2d[0,1];M5W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,115,"B2 T5 G2 last M3W3d[1,3];M5W2d[0,2];M3W3d[0,1]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,116,"B3 T5 G1 last M2W2d[1,2];M4W3d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,117,"B3 T5 G1 last M5W4d[1,3];M4W1d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,118,"B2 T5 G3 first M2W2d[1,3];M3W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,119,"B3 T5 G1 last M2W2d[1,2];M4W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,120,"B3 T5 G1 last M2W2d[0,2];M3W3d[0,2]","[0, 1]",2,2,3,2,2,2,6,3
+held_out,31415,121,"B2 T5 G1 first M5W3d[0,1];M2W2d[1,2];M5W2d[1,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,122,"B2 T5 G2 first M3W1d[0,1];M4W1d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,123,"B2 T5 G3 last M3W2d[1,3];M2W2d[1,3];M5W3d[0,2]","[1, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,124,"B2 T5 G3 last M3W3d[0,1];M5W2d[1,2];M2W2d[0,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,125,"B3 T5 G1 first M2W1d[0,1];M5W5d[0,1]","[0, 0]",4,4,4,4,4,4,4,4
+held_out,31415,126,"B3 T5 G3 first M2W1d[1,2];M2W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,127,"B3 T5 G1 first M5W1d[1,2];M5W2d[0,1];M4W4d[0,2]","[1, 0, 1]",5,,6,6,5,6,6,5
+held_out,31415,128,"B3 T5 G1 first M3W3d[1,2];M2W1d[1,2];M5W2d[0,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,129,"B3 T5 G1 last M4W3d[0,2];M2W2d[0,1]","[1, 0]",2,3,3,3,2,3,6,3
+held_out,31415,130,"B2 T5 G1 first M5W5d[1,2];M2W1d[1,2];M4W3d[0,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,131,"B3 T5 G2 last M4W4d[1,3];M3W2d[1,2];M2W1d[0,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,132,"B2 T5 G2 last M4W2d[1,2];M2W1d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,133,"B2 T5 G1 last M3W1d[0,2];M4W3d[1,3]","[0, 1]",5,6,6,6,6,6,6,6
+held_out,31415,134,"B3 T5 G3 last M3W1d[0,2];M2W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,135,"B3 T5 G2 last M3W3d[0,1];M5W5d[1,3];M2W2d[0,2]","[1, 1, 1]",5,,5,6,5,6,6,5
+held_out,31415,136,"B3 T5 G1 last M5W3d[1,3];M4W2d[1,3];M2W1d[1,3]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,137,"B2 T5 G2 last M3W2d[1,3];M2W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,138,"B3 T5 G3 last M5W1d[0,1];M4W3d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,139,"B2 T5 G1 last M3W3d[0,2];M5W4d[0,2]","[1, 0]",4,5,5,5,4,5,6,4
+held_out,31415,140,"B3 T5 G1 last M3W1d[0,1];M2W2d[1,3]","[1, 1]",2,2,2,3,2,3,6,3
+held_out,31415,141,"B2 T5 G1 first M3W2d[1,2];M2W1d[1,3];M2W1d[1,3]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,142,"B2 T5 G2 last M3W1d[0,1];M2W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,143,"B2 T5 G2 first M3W1d[0,1];M3W1d[0,1]","[0, 0]",5,5,5,5,5,5,5,5
+held_out,31415,144,"B2 T5 G1 last M2W1d[1,2];M2W1d[1,2];M5W3d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,145,"B3 T5 G3 first M5W1d[1,2];M4W2d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,146,"B3 T5 G1 first M4W1d[0,2];M3W3d[0,1]","[0, 0]",4,4,4,4,4,4,5,4
+held_out,31415,147,"B2 T5 G2 last M2W2d[1,2];M5W4d[0,2];M3W2d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,148,"B3 T5 G1 first M5W2d[0,2];M5W2d[1,3]","[0, 1]",5,5,6,5,5,5,6,5
+held_out,31415,149,"B2 T5 G2 last M3W1d[1,2];M3W3d[1,2];M3W2d[1,3]","[1, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,150,"B3 T5 G3 last M4W3d[1,2];M4W3d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,151,"B2 T5 G3 last M3W2d[0,2];M5W1d[0,1];M2W1d[0,1]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,152,"B3 T5 G2 last M5W1d[1,3];M3W3d[0,2]","[1, 0]",3,3,5,5,5,5,5,4
+held_out,31415,153,"B2 T5 G3 first M5W2d[0,2];M2W1d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,154,"B2 T5 G3 last M4W1d[1,2];M4W3d[1,2];M3W3d[0,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,155,"B2 T5 G2 last M5W4d[0,2];M3W2d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,156,"B3 T5 G1 last M2W2d[1,2];M5W5d[1,2]","[1, 1]",4,5,6,4,4,4,6,6
+held_out,31415,157,"B3 T5 G2 last M4W4d[0,2];M4W1d[1,2];M3W1d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,158,"B3 T5 G1 first M4W4d[1,3];M2W1d[0,2]","[1, 0]",4,4,4,4,4,4,4,4
+held_out,31415,159,"B3 T5 G1 first M4W4d[1,3];M3W3d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,160,"B2 T5 G3 last M3W2d[1,2];M3W1d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,161,"B3 T5 G3 last M5W5d[1,3];M2W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,162,"B2 T5 G1 last M4W2d[0,1];M5W3d[1,3]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,163,"B2 T5 G2 first M3W2d[0,2];M2W2d[0,1];M3W1d[1,2]","[0, 1, 1]",5,,5,5,5,6,6,5
+held_out,31415,164,"B3 T5 G1 last M5W4d[1,3];M4W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,165,"B3 T5 G1 first M5W4d[0,2];M4W2d[0,1]","[0, 0]",4,4,4,4,4,4,5,4
+held_out,31415,166,"B2 T5 G1 first M4W3d[1,2];M3W1d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,167,"B3 T5 G2 first M5W1d[0,2];M5W1d[0,1]","[1, 1]",4,4,4,4,4,4,5,4
+held_out,31415,168,"B2 T5 G2 first M3W1d[0,1];M5W2d[0,1]","[1, 0]",5,5,6,6,5,6,6,6
+held_out,31415,169,"B3 T5 G3 last M2W2d[0,2];M2W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,170,"B2 T5 G2 last M2W1d[1,2];M4W4d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,171,"B3 T5 G3 first M3W1d[0,2];M3W3d[0,1]","[1, 0]",4,4,5,5,4,5,5,5
+held_out,31415,172,"B2 T5 G3 last M3W1d[0,2];M2W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,173,"B3 T5 G2 first M5W3d[0,2];M5W4d[1,2]","[1, 1]",5,6,6,6,5,6,6,6
+held_out,31415,174,"B3 T5 G2 last M5W5d[0,1];M5W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,175,"B2 T5 G3 first M4W4d[0,2];M4W1d[0,2]","[1, 1]",5,5,5,5,5,5,6,5
+held_out,31415,176,"B3 T5 G1 last M3W1d[1,3];M5W4d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,177,"B2 T5 G2 last M3W3d[0,1];M3W3d[0,2]","[0, 0]",5,5,5,5,5,5,5,5
+held_out,31415,178,"B2 T5 G1 first M3W1d[1,2];M4W2d[0,2];M4W4d[1,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,179,"B3 T5 G3 first M4W3d[0,1];M2W2d[0,2]","[1, 1]",3,4,3,3,3,3,6,3
+held_out,31415,180,"B2 T5 G3 first M2W1d[0,1];M2W2d[0,1];M3W3d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,181,"B3 T5 G3 first M4W2d[1,2];M5W4d[0,2]","[1, 1]",5,6,6,6,5,6,6,6
+held_out,31415,182,"B3 T5 G1 first M5W2d[1,2];M5W5d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,183,"B3 T5 G3 first M5W4d[0,1];M2W2d[0,1];M4W1d[0,1]","[1, 0, 1]",4,,6,5,5,5,6,5
+held_out,31415,184,"B3 T5 G3 first M3W1d[0,2];M5W5d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,185,"B3 T5 G3 first M4W4d[0,2];M4W4d[1,3]","[1, 1]",5,6,6,6,5,6,6,6
+held_out,31415,186,"B2 T5 G2 last M5W2d[1,2];M4W2d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,187,"B2 T5 G1 first M5W5d[0,2];M2W1d[0,2]","[1, 1]",3,4,3,3,3,4,5,4
+held_out,31415,188,"B2 T5 G1 first M3W1d[1,3];M5W5d[0,1];M5W1d[0,1]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,189,"B2 T5 G1 first M4W2d[1,3];M3W2d[1,3];M4W4d[1,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,190,"B2 T5 G1 first M4W3d[1,2];M2W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,191,"B2 T5 G2 last M3W1d[0,2];M3W1d[1,3]","[0, 1]",4,4,5,5,4,5,5,5
+held_out,31415,192,"B2 T5 G3 first M2W1d[1,3];M2W2d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,193,"B2 T5 G1 last M3W3d[0,1];M5W4d[0,1]","[0, 0]",5,5,5,5,5,5,6,5
+held_out,31415,194,"B3 T5 G2 last M3W2d[0,2];M2W1d[1,2]","[1, 1]",2,2,2,2,2,2,2,2
+held_out,31415,195,"B3 T5 G1 last M4W4d[1,3];M2W2d[1,2];M2W2d[0,1]","[1, 1, 0]",4,,6,6,4,6,6,5
+held_out,31415,196,"B2 T5 G2 last M3W1d[1,2];M2W1d[0,2];M5W4d[0,1]","[1, 0, 1]",5,,5,5,6,5,6,6
+held_out,31415,197,"B2 T5 G1 first M5W3d[1,2];M3W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,198,"B3 T5 G2 first M4W3d[1,3];M2W2d[0,1]","[1, 1]",4,4,4,4,4,4,5,4
+held_out,31415,199,"B2 T5 G3 last M3W1d[1,2];M5W2d[0,1]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,200,"B2 T5 G1 first M5W2d[0,1];M5W5d[1,2];M3W3d[0,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,201,"B2 T5 G1 last M4W3d[0,1];M4W2d[0,2];M4W4d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,202,"B2 T5 G2 first M2W1d[1,2];M5W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,203,"B3 T5 G3 last M2W1d[0,2];M5W5d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,204,"B2 T5 G2 last M5W4d[1,3];M2W1d[0,1];M2W2d[1,3]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,205,"B3 T5 G1 last M5W5d[0,2];M5W4d[0,2]","[0, 0]",5,5,5,5,5,5,6,5
+held_out,31415,206,"B3 T5 G2 last M4W2d[1,2];M4W3d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,207,"B3 T5 G1 last M3W1d[0,1];M5W5d[1,2];M2W2d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,208,"B3 T5 G1 first M2W2d[1,2];M3W1d[1,2];M3W2d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,209,"B2 T5 G1 first M2W1d[1,2];M3W3d[0,2];M4W4d[1,3]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,210,"B2 T5 G2 first M5W1d[0,2];M2W2d[0,1];M4W1d[1,3]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,211,"B2 T5 G2 first M3W1d[0,2];M5W2d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,212,"B3 T5 G2 first M3W2d[0,2];M5W5d[1,3];M2W2d[0,1]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,213,"B2 T5 G3 first M2W2d[1,2];M4W4d[1,3]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,214,"B2 T5 G2 last M2W1d[1,3];M2W2d[0,1]","[1, 0]",3,3,4,4,3,4,4,4
+held_out,31415,215,"B2 T5 G3 last M4W2d[1,3];M2W1d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,216,"B2 T5 G3 last M3W1d[1,2];M3W1d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,217,"B2 T5 G3 first M5W4d[1,3];M5W1d[0,2]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,218,"B2 T5 G2 last M3W2d[1,2];M2W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,219,"B3 T5 G1 first M4W4d[0,2];M2W2d[0,2]","[1, 0]",2,3,3,3,2,3,6,3
+held_out,31415,220,"B2 T5 G1 last M3W2d[0,2];M2W1d[0,2]","[1, 1]",2,2,2,2,2,2,6,3
+held_out,31415,221,"B2 T5 G1 last M2W2d[1,2];M3W3d[1,2]","[1, 1]",4,5,6,6,4,6,6,4
+held_out,31415,222,"B2 T5 G3 last M4W1d[0,2];M2W1d[0,1];M2W1d[0,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,223,"B3 T5 G1 first M4W2d[1,3];M3W2d[0,1];M2W2d[0,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,224,"B3 T5 G2 last M4W1d[1,3];M4W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,225,"B3 T5 G2 last M3W3d[0,2];M4W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,226,"B3 T5 G2 last M4W4d[1,2];M3W1d[1,2];M4W3d[0,1]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,227,"B3 T5 G3 last M3W1d[1,3];M3W3d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,228,"B3 T5 G3 first M2W2d[1,3];M2W2d[0,2]","[1, 1]",4,4,4,4,4,4,4,4
+held_out,31415,229,"B2 T5 G1 last M5W5d[0,2];M2W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,230,"B2 T5 G1 first M3W1d[0,1];M5W4d[0,1]","[0, 1]",4,5,5,4,4,4,6,4
+held_out,31415,231,"B2 T5 G1 first M5W1d[0,1];M4W3d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,232,"B3 T5 G2 last M2W1d[0,2];M3W3d[1,3];M3W3d[1,3]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,233,"B2 T5 G2 first M5W5d[1,3];M2W2d[0,1]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,234,"B2 T5 G1 last M5W2d[0,2];M4W4d[0,1]","[1, 0]",5,5,5,5,5,5,6,5
+held_out,31415,235,"B3 T5 G3 first M5W5d[0,1];M2W2d[1,2]","[1, 1]",4,5,6,6,4,5,6,4
+held_out,31415,236,"B3 T5 G3 first M2W2d[1,2];M3W3d[1,3];M2W1d[1,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,237,"B2 T5 G1 last M5W5d[0,2];M5W5d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,238,"B2 T5 G2 first M2W1d[0,1];M5W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,239,"B2 T5 G1 first M2W1d[1,2];M2W1d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,240,"B2 T5 G3 last M5W4d[1,3];M4W1d[0,2];M3W1d[0,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,241,"B3 T5 G2 last M3W2d[0,1];M2W2d[1,2];M2W2d[0,1]","[1, 1, 0]",4,,5,5,4,5,6,5
+held_out,31415,242,"B3 T5 G2 last M2W1d[1,2];M2W1d[1,2];M5W1d[0,1]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,243,"B2 T5 G3 first M3W1d[1,3];M5W3d[1,3];M4W2d[0,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,244,"B3 T5 G1 first M3W1d[1,2];M3W3d[0,2]","[1, 0]",3,3,4,4,3,4,4,3
+held_out,31415,245,"B2 T5 G1 last M5W1d[0,2];M5W1d[0,2]","[1, 1]",4,4,4,4,4,4,4,4
+held_out,31415,246,"B2 T5 G1 last M3W3d[1,2];M4W4d[1,3];M5W1d[1,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,247,"B3 T5 G3 first M4W1d[1,2];M3W1d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,248,"B2 T5 G1 first M4W3d[0,2];M3W1d[0,1];M2W2d[0,1]","[1, 1, 1]",4,,4,4,4,4,6,4
+held_out,31415,249,"B2 T5 G1 first M5W3d[1,2];M2W2d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,250,"B2 T5 G3 first M4W2d[1,2];M5W4d[1,3];M3W2d[0,1]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,251,"B2 T5 G1 last M4W3d[1,3];M4W4d[0,1];M5W1d[0,1]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,252,"B3 T5 G3 last M3W3d[0,1];M5W4d[0,2];M3W1d[0,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,253,"B3 T5 G3 first M3W1d[1,3];M5W2d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,254,"B2 T5 G1 first M2W2d[0,2];M5W3d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,255,"B3 T5 G3 first M2W1d[0,2];M5W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,256,"B2 T5 G2 first M3W2d[0,1];M4W4d[1,3];M4W2d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,257,"B3 T5 G1 first M3W1d[0,2];M2W2d[1,2]","[1, 1]",2,3,3,3,2,3,6,2
+held_out,31415,258,"B2 T5 G1 first M2W1d[1,3];M4W3d[0,2];M5W4d[0,1]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,259,"B3 T5 G1 last M4W3d[1,2];M2W2d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,260,"B3 T5 G1 first M2W1d[0,1];M2W2d[0,2];M2W2d[0,2]","[0, 0, 0]",3,,3,3,3,3,3,3
+held_out,31415,261,"B3 T5 G2 first M2W2d[0,2];M2W2d[0,1]","[0, 1]",3,3,3,3,3,3,3,3
+held_out,31415,262,"B3 T5 G3 first M5W1d[1,3];M2W2d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,263,"B3 T5 G3 last M3W2d[0,2];M4W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,264,"B2 T5 G2 last M5W4d[0,1];M3W2d[1,3];M5W1d[0,1]","[1, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,265,"B2 T5 G3 first M3W2d[1,2];M2W1d[0,2]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,266,"B3 T5 G1 last M3W1d[0,1];M5W3d[1,2]","[0, 1]",4,4,5,4,4,4,4,4
+held_out,31415,267,"B3 T5 G1 last M3W3d[1,3];M4W2d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,268,"B2 T5 G2 last M5W1d[1,3];M3W3d[0,1]","[1, 1]",4,4,4,4,4,5,6,4
+held_out,31415,269,"B3 T5 G2 last M4W2d[1,3];M4W3d[1,2];M5W4d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,270,"B3 T5 G3 last M2W2d[1,2];M2W2d[0,1]","[1, 0]",5,5,5,5,5,5,5,5
+held_out,31415,271,"B3 T5 G1 first M4W3d[1,3];M4W2d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,272,"B2 T5 G1 first M5W3d[0,1];M3W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,273,"B2 T5 G1 last M2W2d[1,3];M4W4d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,274,"B3 T5 G1 last M2W1d[1,3];M3W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,275,"B3 T5 G2 first M3W3d[0,2];M2W1d[1,3]","[0, 1]",3,3,4,4,3,4,6,4
+held_out,31415,276,"B3 T5 G3 last M4W3d[0,1];M5W1d[1,3];M3W3d[1,3]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,277,"B3 T5 G1 first M2W2d[0,1];M5W5d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,278,"B2 T5 G2 last M5W3d[1,2];M2W1d[0,2]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,279,"B3 T5 G1 last M4W1d[1,2];M5W2d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,280,"B3 T5 G3 last M2W1d[1,2];M5W5d[1,2];M2W1d[1,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,281,"B2 T5 G2 first M4W2d[1,3];M3W1d[0,1]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,282,"B3 T5 G3 first M4W2d[1,3];M2W1d[0,2];M3W3d[0,1]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,283,"B3 T5 G1 first M3W3d[1,3];M2W2d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,284,"B2 T5 G2 first M2W1d[0,1];M3W2d[1,2];M3W1d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,285,"B3 T5 G2 first M5W4d[0,2];M4W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,286,"B2 T5 G3 first M4W4d[0,1];M4W3d[1,2];M4W1d[1,3]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,287,"B2 T5 G2 first M2W2d[0,2];M2W2d[1,3];M4W4d[0,2]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,288,"B2 T5 G2 first M5W4d[1,3];M2W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,289,"B3 T5 G1 first M3W2d[1,3];M3W3d[0,2]","[1, 1]",3,3,3,3,3,3,3,3
+held_out,31415,290,"B2 T5 G1 last M2W1d[0,1];M4W2d[0,1]","[1, 1]",3,3,3,3,3,3,4,3
+held_out,31415,291,"B3 T5 G1 first M5W5d[1,2];M2W1d[1,3];M4W4d[0,2]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,292,"B2 T5 G3 first M2W1d[1,2];M2W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,293,"B3 T5 G2 first M5W1d[0,2];M3W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,294,"B2 T5 G1 last M3W2d[1,2];M2W1d[1,3];M4W3d[1,3]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,295,"B2 T5 G2 first M2W2d[1,2];M4W1d[1,2];M4W3d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,296,"B3 T5 G1 first M5W1d[1,3];M2W2d[0,2];M2W2d[0,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,297,"B2 T5 G1 last M2W1d[1,3];M3W2d[1,3];M3W1d[1,3]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,298,"B2 T5 G2 first M3W3d[1,2];M5W3d[1,3];M2W1d[0,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,299,"B2 T5 G3 first M2W1d[0,1];M3W2d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,300,"B3 T5 G2 last M2W1d[0,2];M2W2d[1,2]","[1, 1]",3,3,4,4,3,4,6,3
+held_out,31415,301,"B2 T5 G1 first M4W1d[0,2];M5W5d[1,3]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,302,"B2 T5 G1 first M3W3d[1,2];M4W4d[0,2]","[1, 1]",5,5,6,6,5,5,6,5
+held_out,31415,303,"B3 T5 G3 last M5W5d[0,1];M4W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,304,"B2 T5 G3 first M3W1d[0,2];M2W1d[1,2]","[1, 1]",3,3,3,3,3,3,3,3
+held_out,31415,305,"B3 T5 G2 first M5W3d[1,3];M4W1d[0,2]","[1, 1]",5,5,6,6,5,6,6,6
+held_out,31415,306,"B2 T5 G1 last M4W2d[0,2];M2W2d[0,2]","[0, 0]",4,4,4,4,4,4,6,4
+held_out,31415,307,"B3 T5 G1 last M4W2d[0,1];M3W1d[0,1];M2W1d[1,2]","[0, 1, 1]",3,,4,4,3,4,6,4
+held_out,31415,308,"B2 T5 G2 first M5W2d[1,2];M4W1d[0,1]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,309,"B2 T5 G3 last M3W1d[1,2];M2W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,310,"B3 T5 G2 last M2W1d[1,2];M3W2d[0,2];M3W2d[1,2]","[1, 1, 1]",4,,5,5,4,5,6,5
+held_out,31415,311,"B3 T5 G2 first M4W1d[0,2];M4W1d[1,3]","[1, 1]",3,3,3,3,3,3,4,3
+held_out,31415,312,"B3 T5 G3 first M4W4d[1,3];M3W3d[1,2];M5W5d[0,1]","[1, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,313,"B2 T5 G2 last M5W3d[1,2];M5W3d[0,1]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,314,"B3 T5 G2 last M3W1d[1,3];M4W2d[1,3]","[1, 1]",4,4,4,4,4,4,6,4
+held_out,31415,315,"B2 T5 G3 last M5W3d[0,2];M5W5d[1,3];M4W4d[0,1]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,316,"B2 T5 G3 last M5W5d[1,3];M5W5d[1,3]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,317,"B3 T5 G1 first M3W1d[0,2];M5W4d[1,2];M2W2d[1,3]","[1, 1, 1]",4,,5,6,4,6,6,5
+held_out,31415,318,"B3 T5 G2 first M3W3d[0,2];M4W3d[1,2]","[0, 1]",5,5,5,5,5,5,5,5
+held_out,31415,319,"B2 T5 G3 first M5W3d[1,2];M5W1d[1,3];M5W5d[0,1]","[0, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,320,"B2 T5 G3 last M2W2d[0,1];M4W1d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,321,"B3 T5 G3 first M3W3d[1,3];M5W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,322,"B3 T5 G3 first M3W2d[0,2];M3W3d[1,2]","[0, 1]",5,5,6,6,5,6,6,6
+held_out,31415,323,"B3 T5 G1 first M5W3d[0,2];M2W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,324,"B2 T5 G2 last M5W3d[1,3];M4W3d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,325,"B2 T5 G2 first M3W3d[1,3];M4W2d[0,2];M2W1d[1,2]","[1, 1, 1]",6,,6,6,6,6,6,6
+held_out,31415,326,"B2 T5 G2 last M5W3d[1,2];M5W5d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,327,"B2 T5 G3 last M3W1d[0,2];M4W2d[0,1];M4W1d[1,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,328,"B3 T5 G3 last M4W1d[1,2];M5W3d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,329,"B3 T5 G2 first M5W1d[0,1];M4W3d[1,3];M2W2d[0,2]","[1, 1, 1]",5,,5,6,5,6,6,6
+held_out,31415,330,"B2 T5 G2 last M4W2d[1,3];M2W1d[1,3]","[1, 1]",5,5,5,5,5,5,6,5
+held_out,31415,331,"B2 T5 G2 first M5W5d[1,3];M4W3d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,332,"B3 T5 G1 last M5W4d[0,2];M4W4d[1,2];M5W3d[0,2]","[1, 1, 1]",5,,6,6,6,6,6,6
+held_out,31415,333,"B3 T5 G3 last M2W1d[1,2];M3W2d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,334,"B3 T5 G3 last M4W1d[0,1];M4W2d[0,1];M4W3d[0,2]","[0, 1, 1]",5,,6,6,5,6,6,6
+held_out,31415,335,"B3 T5 G2 first M3W2d[0,2];M5W3d[1,2]","[1, 1]",4,5,5,5,4,5,6,5
+held_out,31415,336,"B2 T5 G1 first M4W4d[1,3];M5W5d[0,1]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,337,"B3 T5 G2 last M2W2d[1,2];M3W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,338,"B2 T5 G3 last M4W4d[1,2];M5W4d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,339,"B3 T5 G3 first M3W1d[0,2];M3W1d[0,2];M5W1d[0,1]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,340,"B2 T5 G2 last M5W2d[0,1];M3W3d[0,1]","[0, 1]",5,6,6,6,5,6,6,6
+held_out,31415,341,"B2 T5 G3 first M2W2d[1,2];M2W2d[0,2]","[1, 0]",5,6,6,6,5,6,6,6
+held_out,31415,342,"B3 T5 G2 first M4W3d[0,2];M2W1d[1,3];M4W2d[0,2]","[1, 1, 1]",4,,4,4,4,5,6,4
+held_out,31415,343,"B3 T5 G2 first M4W2d[0,1];M4W3d[0,1];M2W2d[1,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,344,"B2 T5 G3 last M2W2d[1,3];M2W1d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,345,"B2 T5 G3 last M5W3d[1,3];M3W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,346,"B3 T5 G1 first M3W2d[0,1];M4W4d[0,2];M2W1d[1,2]","[1, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,347,"B2 T5 G3 first M3W3d[0,2];M3W2d[0,2];M4W3d[0,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,348,"B2 T5 G2 first M5W2d[1,3];M4W1d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,349,"B2 T5 G2 last M5W3d[0,2];M4W4d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,350,"B2 T5 G1 first M4W2d[0,2];M3W1d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,351,"B2 T5 G3 last M4W4d[0,1];M3W1d[0,1]","[1, 1]",4,4,4,4,4,5,6,4
+held_out,31415,352,"B3 T5 G1 first M2W1d[1,2];M3W2d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,353,"B2 T5 G2 first M2W1d[0,1];M2W1d[0,1];M3W2d[1,3]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,354,"B3 T5 G1 last M4W3d[0,2];M5W2d[0,2];M5W4d[1,2]","[1, 1, 1]",5,,6,6,5,6,6,6
+held_out,31415,355,"B3 T5 G2 last M3W3d[0,2];M5W5d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,356,"B3 T5 G2 first M2W1d[1,3];M3W1d[0,2]","[1, 1]",2,2,2,2,2,2,3,2
+held_out,31415,357,"B3 T5 G1 first M3W2d[0,2];M4W2d[1,3];M5W2d[0,1]","[0, 1, 1]",5,,5,6,5,5,6,6
+held_out,31415,358,"B3 T5 G2 last M5W4d[0,2];M3W2d[1,2];M2W2d[1,2]","[0, 1, 0]",6,,6,6,6,6,6,6
+held_out,31415,359,"B2 T5 G2 first M4W4d[1,3];M4W1d[0,1]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,360,"B3 T5 G3 first M4W3d[0,2];M3W3d[0,1]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,361,"B2 T5 G3 first M5W3d[0,2];M4W2d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,362,"B2 T5 G2 first M3W2d[0,1];M5W2d[1,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,363,"B2 T5 G1 first M5W3d[0,1];M4W4d[1,2];M4W4d[1,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,364,"B2 T5 G1 first M4W2d[1,2];M3W1d[0,2];M2W2d[0,1]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,365,"B3 T5 G2 first M3W2d[0,1];M2W1d[1,3]","[0, 1]",3,3,4,4,3,4,4,4
+held_out,31415,366,"B2 T5 G3 last M5W5d[0,1];M5W2d[1,3]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,367,"B2 T5 G1 last M4W2d[1,2];M5W1d[1,3]","[1, 1]",5,5,5,6,5,6,6,6
+held_out,31415,368,"B3 T5 G2 last M5W3d[0,2];M3W2d[1,3]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,369,"B2 T5 G3 first M3W3d[0,1];M3W3d[0,1];M3W3d[1,2]","[0, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,370,"B2 T5 G1 first M3W3d[1,2];M3W1d[0,2]","[0, 1]",6,6,6,6,6,6,6,6
+held_out,31415,371,"B2 T5 G1 first M4W3d[1,2];M4W2d[0,2];M3W2d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,372,"B3 T5 G2 last M4W3d[0,1];M5W4d[0,1];M2W1d[1,2]","[0, 1, 1]",4,,5,5,4,5,6,5
+held_out,31415,373,"B3 T5 G3 last M3W2d[1,3];M3W1d[0,1];M3W1d[0,2]","[0, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,374,"B3 T5 G1 last M2W2d[0,2];M4W4d[1,3]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,375,"B2 T5 G3 last M2W1d[0,1];M4W1d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,376,"B3 T5 G1 last M4W3d[1,3];M2W1d[1,3];M5W2d[0,1]","[1, 1, 0]",4,,5,5,5,5,6,5
+held_out,31415,377,"B3 T5 G3 last M2W2d[1,3];M4W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,378,"B3 T5 G3 last M2W1d[0,1];M4W3d[0,2];M4W4d[1,2]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,379,"B2 T5 G3 first M5W1d[1,3];M3W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,380,"B3 T5 G3 first M5W5d[0,1];M2W2d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,381,"B2 T5 G2 first M5W2d[0,2];M5W1d[0,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,382,"B2 T5 G1 last M2W2d[0,2];M2W2d[1,3]","[0, 1]",3,4,3,4,3,4,6,4
+held_out,31415,383,"B2 T5 G3 last M5W4d[1,3];M5W5d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,384,"B3 T5 G2 last M2W2d[1,3];M5W1d[1,3];M4W3d[0,1]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,385,"B3 T5 G2 last M5W3d[0,2];M4W4d[0,2]","[0, 1]",4,4,5,5,4,5,5,5
+held_out,31415,386,"B3 T5 G3 first M3W1d[1,2];M5W2d[1,2]","[1, 1]",5,5,6,6,5,6,6,6
+held_out,31415,387,"B2 T5 G2 last M3W1d[0,1];M5W2d[0,1]","[1, 0]",5,5,6,6,5,6,6,6
+held_out,31415,388,"B3 T5 G3 last M4W4d[0,2];M4W3d[0,2];M4W4d[1,3]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,389,"B3 T5 G1 first M4W4d[0,2];M2W2d[1,2]","[0, 0]",6,6,6,6,6,6,6,6
+held_out,31415,390,"B3 T5 G3 last M5W5d[0,2];M5W1d[0,2];M4W2d[0,2]","[0, 1, 1]",5,,6,6,6,6,6,6
+held_out,31415,391,"B3 T5 G1 first M3W3d[0,2];M4W1d[0,1];M2W1d[0,1]","[1, 0, 1]",3,,4,4,3,4,6,4
+held_out,31415,392,"B2 T5 G1 first M2W1d[1,3];M5W5d[1,2]","[1, 1]",6,6,6,6,6,6,6,6
+held_out,31415,393,"B2 T5 G3 last M2W2d[1,2];M2W1d[0,1]","[1, 0]",5,6,5,6,5,6,6,6
+held_out,31415,394,"B2 T5 G1 last M2W2d[1,2];M2W2d[1,3];M5W3d[0,1]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,395,"B3 T5 G2 last M3W3d[1,2];M3W2d[0,1]","[1, 1]",3,4,4,4,3,4,4,4
+held_out,31415,396,"B2 T5 G1 last M3W1d[0,1];M5W1d[1,2]","[1, 0]",6,6,6,6,6,6,6,6
+held_out,31415,397,"B3 T5 G2 first M5W3d[0,2];M2W2d[0,1];M2W1d[1,3]","[1, 0, 0]",6,,6,6,6,6,6,6
+held_out,31415,398,"B2 T5 G2 last M3W2d[0,1];M2W1d[0,1];M4W4d[1,3]","[1, 0, 1]",6,,6,6,6,6,6,6
+held_out,31415,399,"B2 T5 G2 first M5W3d[0,1];M3W2d[1,2]","[1, 1]",6,6,6,6,6,6,6,6

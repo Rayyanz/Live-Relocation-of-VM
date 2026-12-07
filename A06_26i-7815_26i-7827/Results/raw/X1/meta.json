@@ -1,0 +1,11 @@
+{
+  "experiment": "X1",
+  "config": {
+    "trials": 5000,
+    "seed": 1
+  },
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "started": "2026-12-07 04:13:06",
+  "finished": "2026-12-07 04:13:07"
+}
