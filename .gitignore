@@ -13,3 +13,6 @@ Research Template.docx
 __pycache__/
 *.pyc
 ~$*
+
+# Study handout (kept out of the repository)
+A06_Student_Study_Handout.*
